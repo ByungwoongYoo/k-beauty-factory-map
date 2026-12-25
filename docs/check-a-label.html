@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to find out which factory made a sunscreen</title>
+<meta name="description" content="Four steps to find the manufacturer on any US sunscreen label, using DailyMed and the FDA register.">
+<link rel="canonical" href="https://byungwoongyoo.github.io/k-beauty-factory-map/check-a-label.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="How to find out which factory made a sunscreen">
+<meta property="og:description" content="Four steps to find the manufacturer on any US sunscreen label, using DailyMed and the FDA register.">
+<meta property="og:url" content="https://byungwoongyoo.github.io/k-beauty-factory-map/check-a-label.html">
+<meta property="og:site_name" content="K-Beauty Factory Map">
+<meta name="theme-color" content="#ffd02b">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+
+</head>
+<body>
+<div class="crimp"><div class="wrap"><span>Labels read 25 December 2026</span></div></div>
+<header class="top"><div class="wrap"><a class="mark" href="./">K-Beauty Factory Map</a><nav aria-label="Main"><a href="./#brands">Brands</a><a href="factories/">Factories</a><a href="check-a-label.html" aria-current="page">Check a label yourself</a></nav></div></header>
+<main>
+
+<section class="hero small"><div class="wrap"><div class="ask"><h1>Check any sunscreen’s factory yourself</h1><p>It takes about a minute, and works for every brand that sells sunscreen in the US.</p></div></div></section>
+<section class="wrap block prose">
+<ol class="steps">
+<li><h2>Search DailyMed</h2><p>Type the brand and the word sunscreen at <a href="https://dailymed.nlm.nih.gov/dailymed/">dailymed.nlm.nih.gov</a>, the US National Library of Medicine’s label library.</p></li>
+<li><h2>Open the last section of the label</h2><p>Scroll down to Ingredients and Appearance and click it. It stays closed until you do.</p></li>
+<li><h2>Find the Establishment table</h2><p>It sits at the bottom of that section. Look for the row with the word manufacture. That’s the factory. Rows that only say label, pack or analysis are other companies in the chain. <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4260e410-d2d5-71b4-e063-6294a90a05b8">This Round Lab label</a> is an example. No table means the label doesn’t name a factory.</p></li>
+<li><h2>Look up the address</h2><p>Search the factory’s name in the <a href="https://www.accessdata.fda.gov/scripts/cder/drls/default.cfm">FDA establishment register</a> to see where it is and how long its registration runs.</p></li>
+</ol>
+<h2>How this site does it</h2>
+<p>We take every current US listing that uses a sunscreen filter, open its label and read the companies marked as manufacturer. On 25 December 2026 that was 7,793 labels. 3,770 of them name a manufacturer, and 331 name a plant we could place in Korea from its registered address.</p>
+<p>We group shades of one product together, tidy the capital letters, and match company names to brand names by hand. Bulk ingredients, pain patches and listings that have ended are left out.</p>
+<p>You can <a href="factories.csv">download the table as CSV</a> or read <a href="https://github.com/ByungwoongYoo/k-beauty-factory-map">the code</a>.</p>
+</section>
+
+</main>
+<footer><div class="wrap"><p>Built from public US government records: <a href="https://open.fda.gov/data/ndc/">FDA drug listings</a>, <a href="https://dailymed.nlm.nih.gov/">DailyMed labels</a> and the <a href="https://www.accessdata.fda.gov/scripts/cder/drls/default.cfm">FDA establishment register</a>. This site isn’t connected to the FDA, or to any brand or factory named here. A listing isn’t FDA approval.</p><p>Something wrong or out of date? <a href="https://github.com/ByungwoongYoo/k-beauty-factory-map/issues">Tell us on GitHub</a>.</p></div></footer>
+
+</body>
+</html>

@@ -1,0 +1,7074 @@
+{
+ "meta": {
+  "read": "2026-12-25",
+  "scanned": 7793,
+  "named": 3770,
+  "labels": 331,
+  "products": 182,
+  "brands": 95,
+  "abroad_only": [
+   "Anua",
+   "Baloom",
+   "Melixir",
+   "TIRTIR",
+   "numbuzin"
+  ]
+ },
+ "unnamed": {
+  "Anua": 3,
+  "Avon": 1,
+  "Gangnam Glow": 1,
+  "Round Lab": 1,
+  "TIRTIR": 2,
+  "Touch in Sol": 1,
+  "belif": 4,
+  "d'Alba": 1,
+  "innisfree": 2
+ },
+ "silent": [
+  [
+   "COSRX",
+   5
+  ],
+  [
+   "SKIN1004",
+   1
+  ],
+  [
+   "Purito",
+   1
+  ],
+  [
+   "Etude",
+   1
+  ],
+  [
+   "Laneige",
+   1
+  ],
+  [
+   "Sulwhasoo",
+   4
+  ],
+  [
+   "Hera",
+   41
+  ],
+  [
+   "IOPE",
+   2
+  ],
+  [
+   "Medicube",
+   3
+  ],
+  [
+   "AprilSkin",
+   1
+  ],
+  [
+   "Cell Fusion C",
+   4
+  ],
+  [
+   "ma:nyo",
+   1
+  ],
+  [
+   "Goongbe",
+   4
+  ],
+  [
+   "KraveBeauty",
+   1
+  ],
+  [
+   "Espoir",
+   1
+  ],
+  [
+   "Neogen",
+   1
+  ],
+  [
+   "Scinic",
+   1
+  ]
+ ],
+ "products": [
+  {
+   "brand": "Abib",
+   "name": "Airy Clear Sunscreen Gel Smoothing Tube",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "33d1a5da-68c3-b16e-e063-6294a90a7006",
+     "date": "20261211",
+     "labeler": "Fourcompany Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Abib",
+   "name": "Airy Sun Stick Smoothing Bar",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "f8203d54-cd3d-314d-e053-6394a90ac10d",
+     "date": "20260604",
+     "labeler": "FOURCOMPANY CO., LTD.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Abib",
+   "name": "Dewy Tinted Sunscreen Glow Tube",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "OCTISALATE",
+    "OCTOCRYLENE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "4f15d5ba-6396-56bf-e063-6394a90adb06",
+     "date": "20260410",
+     "labeler": "FOURCOMPANY CO., LTD.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "4f165895-aa84-e215-e063-6394a90a6256",
+     "date": "20260410",
+     "labeler": "FOURCOMPANY CO., LTD.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "4f16b8a4-4279-5f79-e063-6294a90a353d",
+     "date": "20260410",
+     "labeler": "FOURCOMPANY CO., LTD.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Abib",
+   "name": "Heartleaf Mild Sunscreen Relief Tube",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "34965587-c9b7-4066-e063-6394a90ab424",
+     "date": "20250507",
+     "labeler": "FOURCOMPANY CO., LTD.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Abib",
+   "name": "Quick Sun Stick Protection Bar",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "1a2ab632-643f-1aa9-e063-6394a90a0c05",
+     "date": "20260330",
+     "labeler": "FOURCOMPANY CO., LTD.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Accoje",
+   "name": "Protective Air-Fit Mineral Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "4837b4f6-ada9-801a-e063-6294a90a8547",
+     "date": "20260112",
+     "labeler": "UCL Co., Ltd.",
+     "sites": [
+      "696364043"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "696364043"
+   ]
+  },
+  {
+   "brand": "AGE20's",
+   "name": "Signature Essence Cover Pact Intense Cover",
+   "formats": [
+    "Cushion"
+   ],
+   "actives": [
+    "OCTINOXATE",
+    "OCTOCRYLENE",
+    "TITANIUM DIOXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "6967f8bc-3092-44a9-926a-6c11676425e5",
+     "date": "20260121",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "6b27df44-c441-4ae8-a1b0-a9cf2fff6f21",
+     "date": "20260121",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "fa5046f2-a6db-4ac3-a78f-1b5df075d7e8",
+     "date": "20260121",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "58a84ecd-3f27-40fc-8e0b-e29192679e6b",
+     "date": "20260121",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "3c295f6b-6202-a2e1-e063-6394a90a9a60",
+     "date": "20260121",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "0c5fc63f-1899-4406-944a-1cdcdf8b4277",
+     "date": "20260121",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "ebcc2c6c-a039-48d5-8c1c-5b347254c4c2",
+     "date": "20260121",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "37d4d8c1-e76b-48a3-9a13-f0543af1b28f",
+     "date": "20260121",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "b2eee48f-b644-403c-a57e-04a1491bc386",
+     "date": "20260121",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "be9f7608-cfaa-4b16-83dd-0580047af56c",
+     "date": "20260121",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "247afcae-855e-3f69-e063-6394a90a4231",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "247ef1f8-ad12-4f80-e063-6394a90a3e3c",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "e810d366-0c32-5b1c-e053-2a95a90a622e",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "242b7d0e-82d8-793c-e063-6294a90a4aa3",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "3482855b-de85-a5a7-e063-6294a90a55ae",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "e8241828-17b2-96c5-e053-2a95a90a12e5",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "3483e4fa-883b-fb9c-e063-6394a90adcc4",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "242faaed-e85a-a1d7-e063-6294a90aea92",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "3483e7e6-b301-136d-e063-6294a90aba18",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "1176181b-1331-ba68-e063-6394a90a961a",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "247b56ad-4b61-8b6f-e063-6394a90af3b6",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "247d6c0e-8f88-faf0-e063-6394a90a10da",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "3483e998-6122-fb84-e063-6394a90a159f",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "242ff053-b8c0-4f90-e063-6294a90a7bb3",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "24306304-4d0d-c5f0-e063-6394a90afad5",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "c96e691a-99e1-4cb4-aebf-7444f4a6865f",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "ab1c8e9e-fd8f-473e-8930-625706e8e9d6",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "17073264-ec02-4801-841d-86778debd8c4",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "caee5c88-1907-41c1-987e-5bc544267dca",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "279258dd-b3fa-47be-8540-66bd9c879fc5",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "c2ad2a5e-f8fe-41b3-8b0f-9981c337ec5c",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "973b70f1-ee59-4dd9-aca3-432d721204ab",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "4206b607-5c26-4c9d-ade7-58c9740cdbe8",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "208fe03e-384b-4599-a4d0-a553fba306da",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "eb744367-f318-e1e2-e053-2a95a90a2cc4",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "3483dd31-417b-01ba-e063-6294a90a83a8",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "247ed877-2926-1fd9-e063-6394a90aa153",
+     "date": "20251208",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "11f37a57-47ce-4175-e063-6394a90a92ee",
+     "date": "20251208",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "11f1ad4c-af9a-c998-e063-6294a90a15db",
+     "date": "20251208",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "15536331-fec5-4daa-824d-2e32d63e6452",
+     "date": "20250812",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "690511126"
+   ]
+  },
+  {
+   "brand": "AGE20's",
+   "name": "Signature Essence Cover Pact Intense Cover Mini",
+   "formats": [
+    "Cushion"
+   ],
+   "actives": [
+    "OCTINOXATE",
+    "OCTOCRYLENE",
+    "TITANIUM DIOXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "43d5174f-6bd2-1294-e063-6294a90a407b",
+     "date": "20251117",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "43c48c66-bd5b-0024-e063-6394a90a6c7b",
+     "date": "20251117",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "43d53bac-560d-6e4d-e063-6394a90a40c4",
+     "date": "20251117",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "43d506dd-4103-de3c-e063-6294a90ac190",
+     "date": "20251117",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "43c77b48-18fb-3efe-e063-6294a90ade4b",
+     "date": "20251117",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "43c6252f-56b8-9e3c-e063-6294a90aa12c",
+     "date": "20251117",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "43c73747-82b6-c71c-e063-6294a90aea52",
+     "date": "20251117",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "43c5eb1c-b268-acfb-e063-6394a90ad4cc",
+     "date": "20251117",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "43c5d54e-119c-0c6d-e063-6394a90aba4c",
+     "date": "20251117",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "43c512da-e4b6-dd9c-e063-6294a90a1730",
+     "date": "20251117",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "43d55c3d-4550-8131-e063-6394a90a0eed",
+     "date": "20251117",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "43c52258-2549-c42b-e063-6394a90a1526",
+     "date": "20251117",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "43c62e80-9ace-c1f2-e063-6294a90a5bfa",
+     "date": "20251117",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "43c6864c-bc8e-e900-e063-6294a90a7a14",
+     "date": "20251117",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "43d56169-4843-8546-e063-6294a90a8a10",
+     "date": "20251117",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "43c59de6-8eb2-d00a-e063-6294a90a0b04",
+     "date": "20251117",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "43c5bd02-62e0-019a-e063-6294a90adcf3",
+     "date": "20251117",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "43c6157a-4b62-8279-e063-6294a90abe05",
+     "date": "20251117",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "43c784ce-3a54-5416-e063-6294a90ac9a2",
+     "date": "20251117",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "43d5299f-6273-30ab-e063-6294a90a082e",
+     "date": "20251117",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "690511126"
+   ]
+  },
+  {
+   "brand": "AGE20's",
+   "name": "UV Defense Hydro Calming Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "1e9a5c77-7027-3b52-e063-6394a90ac0eb",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "1f9c7718-6fde-236c-e063-6394a90afa19",
+     "date": "20251209",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "690511126"
+   ]
+  },
+  {
+   "brand": "AGE20's",
+   "name": "UV Mineral Priming Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "43c1f70b-0664-40be-e063-6394a90a2b48",
+     "date": "20261012",
+     "labeler": "Aekyung Industrial Co., Ltd.",
+     "sites": [
+      "690511126"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "690511126"
+   ]
+  },
+  {
+   "brand": "Anua",
+   "name": "Zero-Cast Moisturizing Finish Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "31af7b5e-2bd6-63ee-e063-6294a90a0806",
+     "date": "20260119",
+     "labeler": "The Founders Inc.",
+     "sites": [
+      "172198223"
+     ],
+     "others": [],
+     "spf": 50
+    },
+    {
+     "setid": "edf07b7f-46fb-4915-b2ea-83d852617f60",
+     "date": "20250410",
+     "labeler": "ENGLEWOOD LAB, INC.",
+     "sites": [
+      "172198223"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "172198223"
+   ]
+  },
+  {
+   "brand": "Atomy",
+   "name": "BB Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "b0cd27ee-4917-4800-bcdf-c6e14b28c1d1",
+     "date": "20260602",
+     "labeler": "ATOMY CO., LTD.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "Atomy",
+   "name": "Derma Calming Sun Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "TITANIUM DIOXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "fd5fc3ba-6e7c-4e48-8e65-47c03141df45",
+     "date": "20240130",
+     "labeler": "ATOMY CO., LTD.",
+     "sites": [
+      "963271763"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "963271763"
+   ]
+  },
+  {
+   "brand": "Atomy",
+   "name": "Sun Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "bdf0a11d-3563-4b09-a430-f031709cb3f3",
+     "date": "20240130",
+     "labeler": "ATOMY CO., LTD.",
+     "sites": [
+      "963271763"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271763"
+   ]
+  },
+  {
+   "brand": "Atomy",
+   "name": "Sunscreen Beige",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "HOMOSALATE",
+    "OCTISALATE",
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "994d5680-284e-4faf-a29b-4d28f8d46e8f",
+     "date": "20260602",
+     "labeler": "ATOMY CO., LTD.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": 50
+    },
+    {
+     "setid": "711aa92c-81b0-42e4-b83f-9ce95116ec03",
+     "date": "20240216",
+     "labeler": "ATOMY CO., LTD.",
+     "sites": [
+      "963271750"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "963271745",
+    "963271750"
+   ]
+  },
+  {
+   "brand": "Atomy",
+   "name": "Sunscreen White",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "HOMOSALATE",
+    "OCTISALATE",
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "ad0b9091-a990-45bf-93f4-d886be1bbffe",
+     "date": "20260602",
+     "labeler": "ATOMY CO., LTD.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": 50
+    },
+    {
+     "setid": "b8bc0021-bb4d-45f2-a570-3f2e61edf21d",
+     "date": "20240216",
+     "labeler": "ATOMY CO., LTD.",
+     "sites": [
+      "963271750"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "963271745",
+    "963271750"
+   ]
+  },
+  {
+   "brand": "Avon",
+   "name": "Anew Solaire Active Face and Body Protection Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "48e8b7f5-6977-bfae-e063-6394a90a888b",
+     "date": "20260121",
+     "labeler": "THE AVON COMPANY",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "690188305"
+   ]
+  },
+  {
+   "brand": "Avon",
+   "name": "Anew Solaire Everyday Face Protection Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "54f6d7c1-59d1-0b36-e063-6394a90a17a3",
+     "date": "20260623",
+     "labeler": "THE AVON COMPANY",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "690188305"
+   ]
+  },
+  {
+   "brand": "Avon",
+   "name": "Anew Solaire Everyday Mineral Face Protection Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "54f7c1d1-acdb-fd25-e063-6294a90a8173",
+     "date": "20260629",
+     "labeler": "THE AVON COMPANY",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "690188305"
+   ]
+  },
+  {
+   "brand": "Avon",
+   "name": "Beyond Glow Sun Milk",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTINOXATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "38045f75-42c0-7abb-e063-6294a90a8db6",
+     "date": "20261217",
+     "labeler": "LG HOUSEHOLD & HEALTH CARE LTD.",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "690188305"
+   ]
+  },
+  {
+   "brand": "Avon",
+   "name": "Beyond Glow Sun Moisturizer",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "30c83f4f-9de0-6fbf-e063-6394a90af1ae",
+     "date": "20261217",
+     "labeler": "LG HOUSEHOLD & HEALTH CARE LTD.",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "690188305"
+   ]
+  },
+  {
+   "brand": "Avon",
+   "name": "Beyond Glow Tinted Mineral Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "4e43bea2-247d-fe11-e063-6294a90a33a3",
+     "date": "20260330",
+     "labeler": "THE AVON COMPANY",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "690188305"
+   ]
+  },
+  {
+   "brand": "AXIS-Y",
+   "name": "Complete No-Stress Physical Sunscreen V.3",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "1f310fb1-185a-b467-e063-6294a90a72fe",
+     "date": "20261125",
+     "labeler": "Asia Master Trade Co.,Ltd",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "Babience",
+   "name": "Kids Sunscreen Pinkfong Baby Shark",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ENSULIZOLE",
+    "OCTINOXATE",
+    "OCTISALATE",
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "a4364c8d-8b74-130e-e053-2995a90ad1c1",
+     "date": "20250101",
+     "labeler": "LG H&H Co., Ltd.",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    },
+    {
+     "setid": "d2fadd51-6bd8-ae70-e053-2995a90a6213",
+     "date": "20250101",
+     "labeler": "fmg Co.Ltd",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "690188305"
+   ]
+  },
+  {
+   "brand": "Baloom",
+   "name": "2% Panthenol Hydro Airy Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "5148b638-f8a4-fa8b-e063-6294a90ac208",
+     "date": "20260908",
+     "labeler": "ARSN KOREA",
+     "sites": [
+      "809172885"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "809172885"
+   ]
+  },
+  {
+   "brand": "BaseLife",
+   "name": "Clear UV Defense Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "128db446-93ba-4347-bd39-66177572c659",
+     "date": "20260715",
+     "labeler": "Wintech America, Inc.",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "690081646"
+   ]
+  },
+  {
+   "brand": "BaseLife",
+   "name": "Pure Mineral Shield Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "7f741a91-6ed8-4d08-9196-d15527d044d5",
+     "date": "20260715",
+     "labeler": "Wintech America, Inc.",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "690081646"
+   ]
+  },
+  {
+   "brand": "belif",
+   "name": "The True Cream Aqua Bomb Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "11c61b92-89f4-692f-e063-6394a90a69cd",
+     "date": "20240219",
+     "labeler": "LG H&H Co.,Ltd.",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 45
+    },
+    {
+     "setid": "11c651e2-072e-770e-e063-6394a90ad6fa",
+     "date": "20240219",
+     "labeler": "fmg Co.Ltd",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 45
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "690188305"
+   ]
+  },
+  {
+   "brand": "beplain",
+   "name": "Milk Ceramide Moisturizing Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "61b7e2bf-9d75-ba51-e063-6394a90a6227",
+     "date": "20261203",
+     "labeler": "Moments Company Inc.",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "Biodance",
+   "name": "Invisible Collagen Peptide Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "5fb673fc-6e9e-7883-e063-6394a90a8a6a",
+     "date": "20261107",
+     "labeler": "Beautyselection Co., Ltd.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "5f4550dc-ced2-e369-e063-6394a90aa345",
+     "date": "20261102",
+     "labeler": "Beautyselection Co., Ltd.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "Bombee",
+   "name": "Honey Daily Glow Shield Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE",
+    "TITANIUM DIOXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "56112dff-b091-7a56-e063-6294a90a77d3",
+     "date": "20260708",
+     "labeler": "ABT ASIA Inc.",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "Bring Green",
+   "name": "Tea Tree Cica Sun Cream",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "30bdb3c6-2bfa-87c2-e063-6394a90a9a43",
+     "date": "20251117",
+     "labeler": "CJ Olive Young Corporation",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Bring Green",
+   "name": "Tea Tree Cica Sun Cushion",
+   "formats": [
+    "Cushion"
+   ],
+   "actives": [
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "30850a56-6438-dbe1-e063-6294a90a6d9f",
+     "date": "20251117",
+     "labeler": "CJ Olive Young Corporation",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Bubble and Co",
+   "name": "Daily Defense Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "5a8f4d9c-d53c-545c-e063-6294a90a5941",
+     "date": "20261112",
+     "labeler": "DEAR U INTERNATIONAL INC.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "celimax",
+   "name": "Pore Skin Clarifying Daily Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "4edac8d8-523f-8b8b-e063-6294a90a1a25",
+     "date": "20261119",
+     "labeler": "ABSORBLAB Co., Ltd",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "CLE",
+   "name": "CCC Cream",
+   "formats": [
+    "Makeup base"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "OCTINOXATE",
+    "OCTISALATE",
+    "TITANIUM DIOXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "6ab3e360-8104-4439-93fb-e11bc4a77558",
+     "date": "20241219",
+     "labeler": "KW ABSC, INC.",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "3a548deb-3670-4c5b-a139-796701801fed",
+     "date": "20241219",
+     "labeler": "KW ABSC, INC.",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "44cbb226-83ed-401b-baf8-ca8e4740dbef",
+     "date": "20241219",
+     "labeler": "KW ABSC, INC.",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "615f5e39-695d-41d4-af59-e0d3b76789bb",
+     "date": "20241219",
+     "labeler": "KW ABSC, INC.",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "a297ff64-678c-4936-8384-022606a2f33c",
+     "date": "20241219",
+     "labeler": "KW ABSC, INC.",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "2e0365f9-d3c6-4404-90ac-772a829b3ade",
+     "date": "20241219",
+     "labeler": "KW ABSC, INC.",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "aa8176c6-f1c9-43dd-96e0-f7d6ed30a1a2",
+     "date": "20241219",
+     "labeler": "KW ABSC, INC.",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "de50e956-a014-4147-922b-63c95fa6f86b",
+     "date": "20241219",
+     "labeler": "KW ABSC, INC.",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "be4434c0-cbdd-46cb-8015-4c7859e80d4a",
+     "date": "20241219",
+     "labeler": "KW ABSC, INC.",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "b7a4847f-b84d-4f36-8787-104eccd838a0",
+     "date": "20181203",
+     "labeler": "KW ABSC, INC.",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "229c20a3-6288-4ac3-9098-6d1622e906ab",
+     "date": "20181129",
+     "labeler": "KW ABSC, INC.",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "fc90fb8a-44b3-47cd-882e-94ed324ed389",
+     "date": "20181127",
+     "labeler": "KW ABSC, INC.",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "b585f216-4234-47c5-9a6b-8b133ef48aae",
+     "date": "20181127",
+     "labeler": "KW ABSC, INC.",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "14891e26-b3b6-4545-99b1-da914b7f5629",
+     "date": "20181124",
+     "labeler": "KW ABSC, INC.",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "690081646"
+   ]
+  },
+  {
+   "brand": "d'Alba",
+   "name": "Vegan Fresh Sun Cushion",
+   "formats": [
+    "Cushion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "20afcbab-a2f4-7965-e063-6294a90a83d1",
+     "date": "20250608",
+     "labeler": "ADMTMAX LLC",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "d'Alba",
+   "name": "Vegan Fresh Sun Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "HOMOSALATE"
+   ],
+   "labels": [
+    {
+     "setid": "20ae82ae-bc8f-89d1-e063-6394a90afff2",
+     "date": "20250608",
+     "labeler": "ADMTMAX LLC",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "d'Alba",
+   "name": "Vegan Mild Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "20ab5698-cd9f-0821-e063-6394a90a60d7",
+     "date": "20250608",
+     "labeler": "ADMTMAX LLC",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "d'Alba",
+   "name": "Vegan Tone-Up Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "HOMOSALATE"
+   ],
+   "labels": [
+    {
+     "setid": "20adebef-2841-a5c2-e063-6394a90ab063",
+     "date": "20240827",
+     "labeler": "ADMTMAX LLC",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "Danahan",
+   "name": "Moisture Daily Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ENSULIZOLE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "41129799-85ed-2de2-e063-6394a90ab40c",
+     "date": "20251017",
+     "labeler": "Cosmocos Co., Ltd",
+     "sites": [
+      "689387376"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "689387376"
+   ]
+  },
+  {
+   "brand": "Derma:B",
+   "name": "Everyday Fit Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "ba38a43d-7a8a-4814-ba34-0e99124f5fca",
+     "date": "20260204",
+     "labeler": "NeoPharm Co., Ltd.",
+     "sites": [
+      "690104005"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "690104005"
+   ]
+  },
+  {
+   "brand": "Dermaesthetics",
+   "name": "EGF FGF DNA UV Shield",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "OCTINOXATE",
+    "OCTISALATE",
+    "TITANIUM DIOXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "13e2630d-9915-4287-91fd-deb672150131",
+     "date": "20241204",
+     "labeler": "Dermaesthetics Inc.",
+     "sites": [
+      "687515213"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "687515213"
+   ]
+  },
+  {
+   "brand": "Dewytree",
+   "name": "Urban Shade Hyaluronic Lightweight Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "2f1ca6e0-f689-57c7-e063-6394a90a3da5",
+     "date": "20261127",
+     "labeler": "DEWYTREE CO. ,LTD",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "Dewytree",
+   "name": "Urban Shade Invisible Smoothing Pore Sun Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "48406e68-eefd-d2c2-e063-6394a90a4ad9",
+     "date": "20261127",
+     "labeler": "DEWYTREE CO. ,LTD",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "DewyVita",
+   "name": "Zero Spot Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "497c98c3-d809-52e0-e063-6294a90acca2",
+     "date": "20260121",
+     "labeler": "BAREUNPLAN CO.,LTD.",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "Dominas",
+   "name": "Dark Spot UV Defense Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "098c0a9b-2b96-6be3-e063-6294a90a959a",
+     "date": "20260105",
+     "labeler": "LG H&H Co.,Ltd.",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "690188305"
+   ]
+  },
+  {
+   "brand": "Dr.Ceuracle",
+   "name": "Hydra Barrier Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "22c05215-4983-b32e-e063-6394a90a9f67",
+     "date": "20250413",
+     "labeler": "Leegeehaam Cosmetics",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "Dr.G",
+   "name": "Bright Toning Up Tinted Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "HOMOSALATE",
+    "OCTISALATE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "30d34459-b7fb-b0c6-e063-6294a90a08ac",
+     "date": "20260528",
+     "labeler": "GOWOONSESANG COSMETICS CO., LTD.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Dr.G",
+   "name": "Green Mild Up Defense Mineral Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "30d49f24-3e13-385f-e063-6294a90ab5c8",
+     "date": "20260528",
+     "labeler": "GOWOONSESANG COSMETICS CO., LTD.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Dr.G",
+   "name": "R.E.D Blemish Soothing Up Moisture Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE"
+   ],
+   "labels": [
+    {
+     "setid": "30d53b8a-7e35-0b2b-e063-6294a90aa8df",
+     "date": "20260528",
+     "labeler": "GOWOONSESANG COSMETICS CO., LTD.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Dr.Jart+",
+   "name": "Cicapair Color Correcting Treatment",
+   "formats": [
+    "Makeup base"
+   ],
+   "actives": [
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "40f96baf-0359-4d68-801f-68562c909446",
+     "date": "20251231",
+     "labeler": "Have & Be Co., Ltd.",
+     "sites": [
+      "963271745",
+      "963271750"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "01cfe6a6-c2e4-8fb8-e063-6294a90adc78",
+     "date": "20250206",
+     "labeler": "Have & Be Co., Ltd.",
+     "sites": [
+      "243501959"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "243501959",
+    "963271745",
+    "963271750"
+   ]
+  },
+  {
+   "brand": "Dr.Jart+",
+   "name": "Cicapair Soothing Color Correcting Treatment",
+   "formats": [
+    "Makeup base"
+   ],
+   "actives": [
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "32c1aba6-5e29-aba9-e063-6394a90a8e56",
+     "date": "20250414",
+     "labeler": "Have & Be Co., Ltd.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": 30
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "Dr.Jart+",
+   "name": "Cicapair Tiger Grass Camo Drops",
+   "formats": [
+    "Makeup base"
+   ],
+   "actives": [
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "f06348f5-4ebc-325b-e053-2a95a90ada52",
+     "date": "20251231",
+     "labeler": "Have & Be Co., Ltd.",
+     "sites": [
+      "963271745",
+      "963271750"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "01cf0522-a3c1-aea8-e063-6294a90aabfe",
+     "date": "20250206",
+     "labeler": "Have & Be Co., Ltd.",
+     "sites": [
+      "243501959"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "243501959",
+    "963271745",
+    "963271750"
+   ]
+  },
+  {
+   "brand": "Dr.Jart+",
+   "name": "Every Sun Day Mineral Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "f06c31b4-da5f-6495-e053-2995a90ae67c",
+     "date": "20251231",
+     "labeler": "Have & Be Co., Ltd.",
+     "sites": [
+      "963271745",
+      "963271750"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "02a671ed-485d-d6b7-e063-6394a90ad4af",
+     "date": "20250206",
+     "labeler": "Have & Be Co., Ltd.",
+     "sites": [
+      "243501959"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "243501959",
+    "963271745",
+    "963271750"
+   ]
+  },
+  {
+   "brand": "Dr.Jart+",
+   "name": "Every Sun Day Sun Fluid",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTINOXATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "02a72c6d-da42-14b2-e063-6394a90af5cb",
+     "date": "20250206",
+     "labeler": "Have & Be Co., Ltd.",
+     "sites": [
+      "243501959"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "f06d8f90-f3df-6d76-e053-2a95a90af1f8",
+     "date": "20250124",
+     "labeler": "Have & Be Co., Ltd.",
+     "sites": [
+      "963271745",
+      "963271750"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "243501959",
+    "963271745",
+    "963271750"
+   ]
+  },
+  {
+   "brand": "Dr.Jart+",
+   "name": "Every Sun Day Ultra-Sheer Priming Sunscreen Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "2b53aa68-9c05-1682-e063-6294a90a968c",
+     "date": "20250128",
+     "labeler": "Have & Be Co., Ltd.",
+     "sites": [
+      "689049693",
+      "963271745",
+      "963271750"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693",
+    "963271745",
+    "963271750"
+   ]
+  },
+  {
+   "brand": "Dr.Jart+",
+   "name": "Premium Beauty Balm",
+   "formats": [
+    "Makeup base"
+   ],
+   "actives": [
+    "OCTINOXATE",
+    "OCTISALATE",
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "4a7e868d-6310-6ee4-e063-6394a90aebce",
+     "date": "20260506",
+     "labeler": "Have & Be Co., Ltd.",
+     "sites": [
+      "963271745",
+      "963271750"
+     ],
+     "others": [],
+     "spf": 30
+    },
+    {
+     "setid": "45b1c2c6-a45b-4a45-bec9-e5341079c0a1",
+     "date": "20251231",
+     "labeler": "Have & Be Co., Ltd.",
+     "sites": [
+      "963271745",
+      "963271750"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "28a2ba45-1eff-488c-aae4-362b9f78b8df",
+     "date": "20251231",
+     "labeler": "Have & Be Co., Ltd.",
+     "sites": [
+      "963271750"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "3c346960-b76b-4241-a188-8ee694853078",
+     "date": "20251231",
+     "labeler": "Have & Be Co., Ltd.",
+     "sites": [
+      "963271750"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "b38b1b64-b433-4e11-9cf6-2108a552d139",
+     "date": "20251231",
+     "labeler": "Have & Be Co., Ltd.",
+     "sites": [
+      "963271745",
+      "963271750"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "02a82029-bdb1-cbe0-e063-6294a90a08f3",
+     "date": "20250206",
+     "labeler": "Have & Be Co., Ltd.",
+     "sites": [
+      "243501959"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "02a87c6b-3c7d-5942-e063-6294a90aa452",
+     "date": "20250206",
+     "labeler": "Have & Be Co., Ltd.",
+     "sites": [
+      "243501959"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "02a8bab8-ca5d-6b65-e063-6294a90abb07",
+     "date": "20250206",
+     "labeler": "Have & Be Co., Ltd.",
+     "sites": [
+      "243501959"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "243501959",
+    "963271745",
+    "963271750"
+   ]
+  },
+  {
+   "brand": "Dr.Oracle",
+   "name": "Air Fit Defense Soothing Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "HOMOSALATE",
+    "OCTISALATE",
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "21424f78-f8d5-6a9b-e063-6294a90ab7dc",
+     "date": "20260202",
+     "labeler": "Oracle Cosmetic Co., Ltd.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "Dr.Rosa",
+   "name": "Vita-Hydro Cloud Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "5ffb7479-b326-2a1d-e063-6394a90a9a38",
+     "date": "20261111",
+     "labeler": "Enhance B Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Eadem",
+   "name": "Sunsuede Daily Sunscreen and Blurring Primer",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "4ca05e2f-f0c5-821c-e063-6294a90a90b8",
+     "date": "20260309",
+     "labeler": "EADEM, Inc.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Elizabeth Arden",
+   "name": "Eight Hour HydraPlay",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "2cc74177-0f62-106e-e063-6394a90a6e28",
+     "date": "20250616",
+     "labeler": "Revlon Consumer Products Corp",
+     "sites": [
+      "694185577"
+     ],
+     "others": [],
+     "spf": 40
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "694185577"
+   ]
+  },
+  {
+   "brand": "Elroel",
+   "name": "Pang Pang Sun Cushion Plus",
+   "formats": [
+    "Cushion"
+   ],
+   "actives": [
+    "OCTINOXATE",
+    "OCTISALATE",
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "5ffaad65-f0b2-416a-b0a3-b92e880641e4",
+     "date": "20250918",
+     "labeler": "MONOGLOT HOLDINGS Inc.",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "690081646"
+   ]
+  },
+  {
+   "brand": "Elroel",
+   "name": "Pang Pang Sun Cushion S7",
+   "formats": [
+    "Cushion"
+   ],
+   "actives": [
+    "OCTINOXATE",
+    "OCTISALATE",
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "256bf56f-aefa-47ce-890c-5a3896c11b92",
+     "date": "20260417",
+     "labeler": "MONOGLOT HOLDINGS Inc.",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "690081646"
+   ]
+  },
+  {
+   "brand": "Esfolio",
+   "name": "Hyaluronic Protection Sun Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "618c0216-b316-c604-e063-6394a90ad690",
+     "date": "20261202",
+     "labeler": "BEAUTYINSIDE CO., LTD.",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "Esfolio",
+   "name": "Hyaluronic Protection Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "5cd3834a-a47f-dc91-e063-6294a90a7d7e",
+     "date": "20261112",
+     "labeler": "BEAUTYINSIDE CO., LTD.",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "Estée Lauder",
+   "name": "Double Wear Soft Glow Matte Cushion Makeup",
+   "formats": [
+    "Cushion"
+   ],
+   "actives": [
+    "OCTINOXATE",
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "c670635a-63d8-4b0b-afd7-b26e969f93a1",
+     "date": "20231221",
+     "labeler": "ESTEE LAUDER INC",
+     "sites": [
+      "689049693"
+     ],
+     "others": [
+      "Estee Lauder N.V."
+     ],
+     "spf": 36
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Estée Lauder",
+   "name": "Serve & Prime Sunscreen Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "575fc04a-794a-93e7-e063-6394a90a7e67",
+     "date": "20260724",
+     "labeler": "ESTEE LAUDER INC",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": 40
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Eva Claire",
+   "name": "Natural Professional Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "4a870452-cac2-4d2c-e063-6294a90abb07",
+     "date": "20261206",
+     "labeler": "Eva Claire Cosmetics Co., Ltd.",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "Frudia",
+   "name": "Blueberry Hydrating Air Fit Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "8b2a1baa-e528-48d6-9cd8-c3cb55e0641b",
+     "date": "20250228",
+     "labeler": "WELCOS CO.,LTD.",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "Fully",
+   "name": "Rice Ceramide Moisture Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "d8bfe222-3184-4c98-9876-ef5ac81772b6",
+     "date": "20260224",
+     "labeler": "Adapt Inc.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "Gangnam Glow",
+   "name": "Day Shield Perfect Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "OCTISALATE",
+    "OCTOCRYLENE",
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "11c37acc-abb8-8c38-e063-6294a90a7932",
+     "date": "20240219",
+     "labeler": "LG H&H Co., Ltd.",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    },
+    {
+     "setid": "11c461f7-0f34-65ff-e063-6294a90a3da7",
+     "date": "20240219",
+     "labeler": "fmg Co.Ltd",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "690188305"
+   ]
+  },
+  {
+   "brand": "Goodal",
+   "name": "Green Tangerine Vita C Dark Spot UV Defense Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "77a0d190-f558-474b-89d2-c79b37c50c0d",
+     "date": "20250416",
+     "labeler": "CLIO COSMETICS Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Goodal",
+   "name": "Heartleaf Soothing Moisture Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "8d147089-709f-4468-a47d-9251e737c9a4",
+     "date": "20260315",
+     "labeler": "CLIO COSMETICS Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Goodal",
+   "name": "Heartleaf Soothing Quick Sliding Sunscreen Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "bce6008b-3dab-44e4-9a07-d996bf652d07",
+     "date": "20260317",
+     "labeler": "CLIO COSMETICS Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Goodal",
+   "name": "Heartleaf Soothing Zinc 100 Mineral Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "c7b13245-a3e0-4d53-b7fe-9b2c9707ab9e",
+     "date": "20260318",
+     "labeler": "CLIO COSMETICS Co., Ltd.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "Haruharu Wonder",
+   "name": "Centella Calm Cloud SPF",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "4eee0e75-201c-6d98-e063-6394a90ab7c4",
+     "date": "20260918",
+     "labeler": "DFS Company",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "heimish",
+   "name": "RX Hyaluronic Acid Hydrating Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "2dc41560-f4a7-5f0b-e063-6294a90a0630",
+     "date": "20261110",
+     "labeler": "ONEAND CO., LTD.",
+     "sites": [
+      "690104005"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "690104005"
+   ]
+  },
+  {
+   "brand": "Holika Holika",
+   "name": "Aloe Cica UV Defense Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE"
+   ],
+   "labels": [
+    {
+     "setid": "4fa30449-5332-1492-e063-6394a90a585f",
+     "date": "20260417",
+     "labeler": "Enprani Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "innisfree",
+   "name": "Daily UV Defense Invisible Sunscreen",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE"
+   ],
+   "labels": [
+    {
+     "setid": "4b5f84f6-acbf-8a7b-e063-6394a90a188e",
+     "date": "20261102",
+     "labeler": "Innisfree Corporation",
+     "sites": [
+      "963271763"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271763"
+   ]
+  },
+  {
+   "brand": "innisfree",
+   "name": "Daily UV Defense Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE"
+   ],
+   "labels": [
+    {
+     "setid": "4abcf59f-2535-5735-e063-6394a90ab506",
+     "date": "20261102",
+     "labeler": "Innisfree Corporation",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": 50
+    },
+    {
+     "setid": "0e9b6697-28a3-f69f-e063-6394a90a9d11",
+     "date": "20251120",
+     "labeler": "Innisfree Corporation",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": 36
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "IPKN",
+   "name": "Moist and Firm Beauty Balm",
+   "formats": [
+    "Makeup base"
+   ],
+   "actives": [
+    "TITANIUM DIOXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "77d77838-aa13-4939-a1a0-50189fbb3fe0",
+     "date": "20241025",
+     "labeler": "Inel Cosmetics Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "1af6184e-3dc4-4eb3-8d51-aca724473451",
+     "date": "20241025",
+     "labeler": "Inel Cosmetics Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Isa Knox",
+   "name": "365 BB Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "TITANIUM DIOXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "65e70306-9e79-494d-9217-a43002f16307",
+     "date": "20260123",
+     "labeler": "LG Household and Healthcare, Inc.",
+     "sites": [
+      "172198223"
+     ],
+     "others": [],
+     "spf": 40
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "172198223"
+   ]
+  },
+  {
+   "brand": "Isa Knox",
+   "name": "Anew Solaire Active Face and Body Protection Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "d6e831a1-c82f-3e1f-e053-2a95a90ae1f6",
+     "date": "20261217",
+     "labeler": "LG H&H Co., Ltd.",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    },
+    {
+     "setid": "d6de8135-3c70-2036-e053-2995a90a040b",
+     "date": "20261217",
+     "labeler": "fmg Co.Ltd",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "690188305"
+   ]
+  },
+  {
+   "brand": "Isa Knox",
+   "name": "Anew Solaire Everyday Face Protection Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "d6e82b4e-ce83-0ca2-e053-2a95a90a88de",
+     "date": "20261217",
+     "labeler": "LG H&H Co., Ltd.",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    },
+    {
+     "setid": "016798a8-4275-47d0-e063-6294a90a5aca",
+     "date": "20261217",
+     "labeler": "LG H&H Co., Ltd.",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    },
+    {
+     "setid": "d6dcdb08-3407-90e1-e053-2a95a90a83bf",
+     "date": "20261217",
+     "labeler": "fmg Co.Ltd",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    },
+    {
+     "setid": "02e64868-d545-4af7-e063-6394a90aa7c7",
+     "date": "20261217",
+     "labeler": "fmg Co.Ltd",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "690188305"
+   ]
+  },
+  {
+   "brand": "Isa Knox",
+   "name": "Anew Solaire Everyday Mineral Face Protection Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "f1166cb4-b471-7043-e053-2a95a90a7fa7",
+     "date": "20261217",
+     "labeler": "LG H&H Co., Ltd.",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    },
+    {
+     "setid": "0166d193-fc4d-51f7-e063-6294a90aaf32",
+     "date": "20261217",
+     "labeler": "LG H&H Co., Ltd.",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    },
+    {
+     "setid": "f114e45c-6c31-2382-e053-2995a90ac754",
+     "date": "20261217",
+     "labeler": "fmg Co.Ltd",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    },
+    {
+     "setid": "02e61a43-3021-edc1-e063-6294a90ad4b6",
+     "date": "20261217",
+     "labeler": "fmg Co.Ltd",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "690188305"
+   ]
+  },
+  {
+   "brand": "Isa Knox",
+   "name": "LXNEW Platinum Sculpting Day Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "d6e82b4e-ce84-0ca2-e053-2a95a90a88de",
+     "date": "20261217",
+     "labeler": "LG H&H Co., Ltd.",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 30
+    },
+    {
+     "setid": "d6deadbd-524f-7506-e053-2a95a90a0a1b",
+     "date": "20261217",
+     "labeler": "fmg Co.Ltd",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 30
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "690188305"
+   ]
+  },
+  {
+   "brand": "Isa Knox",
+   "name": "UV Sun Pro 365 Sheer Mineral Face",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "2eeac795-b74e-b3a3-e063-6294a90abf52",
+     "date": "20261217",
+     "labeler": "LG HOUSEHOLD & HEALTH CARE LTD.",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "690188305"
+   ]
+  },
+  {
+   "brand": "Isntree",
+   "name": "Hyaluronic Acid Daily Sun Gel",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE"
+   ],
+   "labels": [
+    {
+     "setid": "2b3bdbe1-ede9-cd60-e063-6394a90ab2f3",
+     "date": "20261217",
+     "labeler": "ISNTREE Inc.",
+     "sites": [
+      "963271750"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "5a3a17ff-a7fd-f707-e063-6394a90a3182",
+     "date": "20260829",
+     "labeler": "ISNTREE Inc.",
+     "sites": [
+      "963271750"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "5a02c540-5b3b-9379-e063-6294a90a00f6",
+     "date": "20260827",
+     "labeler": "ISNTREE Inc.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "0ef5d5ce-3bdf-dffc-e063-6394a90aad54",
+     "date": "20260325",
+     "labeler": "ISNTREE Inc.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271745",
+    "963271750"
+   ]
+  },
+  {
+   "brand": "Isntree",
+   "name": "Hyaluronic Acid Natural Sun Cream",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "2a86be75-c0f3-a8a1-e063-6294a90a0448",
+     "date": "20261217",
+     "labeler": "ISNTREE Inc.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "5a3a59b2-18b6-521b-e063-6294a90a2958",
+     "date": "20260829",
+     "labeler": "ISNTREE Inc.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Isntree",
+   "name": "Hyaluronic Acid Sensitive Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "58e38665-0bca-fb02-e063-6394a90ad62a",
+     "date": "20260813",
+     "labeler": "ISNTREE Inc.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "Isntree",
+   "name": "Hyaluronic Acid Watery Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "59e9279a-2427-d6bc-e063-6394a90ae86e",
+     "date": "20260825",
+     "labeler": "ISNTREE Inc.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "59ac747a-f9c7-2c18-e063-6394a90a2306",
+     "date": "20260823",
+     "labeler": "ISNTREE Inc.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "557477a2-def8-740b-e063-6294a90ad287",
+     "date": "20260630",
+     "labeler": "ISNTREE Inc.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Isntree",
+   "name": "Onion Newpair Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTINOXATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "14b11b42-d1fe-572f-e063-6394a90a9eec",
+     "date": "20261217",
+     "labeler": "ISNTREE Inc.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "0f072099-d57d-4dc4-e063-6394a90ab438",
+     "date": "20261217",
+     "labeler": "ISNTREE Inc.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "iUNIK",
+   "name": "Beta-Glucan Mild Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "47d6ad8b-1081-ee21-e063-6294a90a0e63",
+     "date": "20261113",
+     "labeler": "IUNIK Co., Ltd",
+     "sites": [
+      "696364043"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "696364043"
+   ]
+  },
+  {
+   "brand": "iUNIK",
+   "name": "Centella Relief Soothing Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "47d170e3-dd76-d413-e063-6294a90ae8e4",
+     "date": "20260107",
+     "labeler": "IUNIK Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "JMsolution",
+   "name": "Marine Luminous Pearl Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "212d4563-2fad-31a5-e063-6394a90aff71",
+     "date": "20260429",
+     "labeler": "GPNY CORP",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "JMsolution",
+   "name": "Skin Boost Niacinamide Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE",
+    "TITANIUM DIOXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "211dea04-faad-8ffc-e063-6294a90a8d68",
+     "date": "20260429",
+     "labeler": "GPNY CORP",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "Jung Beauty",
+   "name": "Tinted Watery Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "4ced53d0-8bfc-ff8e-e063-6294a90a9dbd",
+     "date": "20260313",
+     "labeler": "KSISTERS PTE. LTD.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Jungsaemmool",
+   "name": "BeginS Blue Chamomile Hyaluronic Acid Airy Sun Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "030a20fb-4846-4a5c-9808-a399aac2ff0b",
+     "date": "20260124",
+     "labeler": "Jungsaemmool Beauty Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Jungsaemmool",
+   "name": "BeginS Blue Chamomile Hyaluronic Acid Aqua Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "62e23503-7233-434a-91f0-092f10d2717d",
+     "date": "20260124",
+     "labeler": "Jungsaemmool Beauty Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Jungsaemmool",
+   "name": "Essential Skin Nuder Cushion",
+   "formats": [
+    "Cushion"
+   ],
+   "actives": [
+    "OCTINOXATE",
+    "OCTISALATE",
+    "TITANIUM DIOXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "3a43c7c0-7468-4b7a-95b9-f03e37f1b49b",
+     "date": "20260417",
+     "labeler": "Jungsaemmool Beauty Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "a251eb20-02e6-4b55-b969-c1bef2f9d732",
+     "date": "20260417",
+     "labeler": "Jungsaemmool Beauty Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "6684d69a-89ff-41e8-81f0-3e2367811a18",
+     "date": "20260417",
+     "labeler": "Jungsaemmool Beauty Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "bf24d081-85f7-4a26-9416-ecff1fe59dec",
+     "date": "20260417",
+     "labeler": "Jungsaemmool Beauty Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "4a09a01a-404f-4b67-91e0-666153f550e8",
+     "date": "20260417",
+     "labeler": "Jungsaemmool Beauty Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "cf7c4445-0382-47ab-aba9-b40d63e4f1cc",
+     "date": "20260417",
+     "labeler": "Jungsaemmool Beauty Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "80c60ffa-69e0-4b31-bd0d-fc8ff9936ba0",
+     "date": "20260417",
+     "labeler": "Jungsaemmool Beauty Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "0e18d601-700a-4c1c-a434-22582253bd95",
+     "date": "20260417",
+     "labeler": "Jungsaemmool Beauty Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "ddb3aa5e-cd1a-4792-b1b1-3604b368e010",
+     "date": "20260417",
+     "labeler": "Jungsaemmool Beauty Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Jungsaemmool",
+   "name": "Essential Skin Nuder Longwear Cushion",
+   "formats": [
+    "Cushion"
+   ],
+   "actives": [
+    "OCTINOXATE",
+    "OCTISALATE",
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "6377c0f7-e2cb-44f0-9786-42c5a9d02f88",
+     "date": "20240804",
+     "labeler": "Jungsaemmool Beauty Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "e98696d2-7f7f-4a4c-b8ae-849f2d211a04",
+     "date": "20240804",
+     "labeler": "Jungsaemmool Beauty Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "ccfafefc-fff4-41ff-baf4-3f430c690be7",
+     "date": "20240804",
+     "labeler": "Jungsaemmool Beauty Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "f31842f7-3474-4462-87e2-c4ebde97a583",
+     "date": "20240804",
+     "labeler": "Jungsaemmool Beauty Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Kahi",
+   "name": "Airy Fit Sun Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "43d5e8fc-dff2-9ce1-e063-6294a90ad762",
+     "date": "20261208",
+     "labeler": "KOREATECH Co.,Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "La Mer",
+   "name": "The Luminous Lifting Cushion Foundation",
+   "formats": [
+    "Cushion"
+   ],
+   "actives": [
+    "TITANIUM DIOXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "66e48ce0-9a5b-4250-b07b-1622b3814c3e",
+     "date": "20241225",
+     "labeler": "MAX HUBER RESEARCH LAB INC",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": 20
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Lapcos",
+   "name": "Daily Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "337c3528-5739-6b4a-e063-6294a90a3cb4",
+     "date": "20250501",
+     "labeler": "LAP USA, INC.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Lebelage",
+   "name": "UV Sun Ultra Shield Sun Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "39eea41c-8703-cf1f-e063-6394a90a5b1f",
+     "date": "20261217",
+     "labeler": "DONGDONGGURIMOO CO.,LTD.",
+     "sites": [
+      "688329887"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "688329887"
+   ]
+  },
+  {
+   "brand": "Lebelage",
+   "name": "UV Sun Ultra Shield Sunscreen Lotion",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTINOXATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "4907eb9c-3978-27ed-e063-6394a90a9f66",
+     "date": "20260122",
+     "labeler": "DONGDONGGURIMOO CO.,LTD.",
+     "sites": [
+      "688329887"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "688329887"
+   ]
+  },
+  {
+   "brand": "Liz Corporation",
+   "name": "Pure Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "4eca5257-6840-2a33-e063-6394a90ade28",
+     "date": "20260406",
+     "labeler": "Liz Corporation Ltd",
+     "sites": [
+      "688201272"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "688201272"
+   ]
+  },
+  {
+   "brand": "Macromotion",
+   "name": "PhotoAge Guard",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "50164bd8-469d-9ec1-e063-6294a90a543d",
+     "date": "20260422",
+     "labeler": "MACROMOTION, INC.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "690177857"
+   ]
+  },
+  {
+   "brand": "Mania Holic",
+   "name": "Sunscreen Pack",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "b95a460c-1f7b-4193-b305-466e073af640",
+     "date": "20260123",
+     "labeler": "Firstmarket Co., ltd.",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "Medi-Peel",
+   "name": "Peptide 9 Bio Sun Stick Pro",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "26db53cd-dd82-8790-e063-6394a90a92b1",
+     "date": "20260703",
+     "labeler": "SKINIDEA CO., LTD",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Medi-Peel",
+   "name": "UV Bio Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "3087771e-2ab8-2198-e063-6294a90a37d4",
+     "date": "20250317",
+     "labeler": "SKINIDEA CO., LTD",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Medifordear",
+   "name": "Cica Calming Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "2bc94923-b221-5159-e063-6394a90ab8ff",
+     "date": "20250115",
+     "labeler": "Youngwon Costech Co.,ltd.",
+     "sites": [
+      "688329887"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "688329887"
+   ]
+  },
+  {
+   "brand": "Meebak",
+   "name": "Cica Redness Solution Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "15eea1eb-9468-4611-915d-e43112c4a4f5",
+     "date": "20250818",
+     "labeler": "Meebak Beauty, Inc",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "Melixir",
+   "name": "Airfit Invisible Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "3c3f4386-9e85-18d7-e063-6394a90a0f9a",
+     "date": "20260929",
+     "labeler": "Melixir Inc.",
+     "sites": [
+      "172198223"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "5c9b063b-1452-aad2-e063-6394a90a843d",
+     "date": "20260929",
+     "labeler": "Melixir Inc.",
+     "sites": [
+      "172198223"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "172198223"
+   ]
+  },
+  {
+   "brand": "Menokin",
+   "name": "30 Seconds Glow and Clear Gel Sunscreen Bright",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "8de4ec46-f60a-4c51-a16e-9140150e2162",
+     "date": "20260401",
+     "labeler": "Forest Avenue Co., Ltd.",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "690081646"
+   ]
+  },
+  {
+   "brand": "Menokin",
+   "name": "30 Seconds Glow and Clear Gel Sunscreen Moisture",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "edbfcf21-96c6-4519-8b08-f9b5ada7d1d7",
+     "date": "20260723",
+     "labeler": "Forest Avenue Co., Ltd.",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "690081646"
+   ]
+  },
+  {
+   "brand": "Midha",
+   "name": "Rice Daily Moisture Sun Cream",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "4b394107-7830-c2c6-e063-6294a90a07d9",
+     "date": "20260410",
+     "labeler": "MIDHA Cosmetic Co.,Ltd.",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "Minicell",
+   "name": "UV Shield Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "48eff8fa-deec-a434-e063-6294a90aa861",
+     "date": "20260121",
+     "labeler": "CELINA CO., LTD.",
+     "sites": [
+      "688201272"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "688201272"
+   ]
+  },
+  {
+   "brand": "Missha",
+   "name": "All Around Essence Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "48f557b5-a844-8c94-e063-6394a90af220",
+     "date": "20260122",
+     "labeler": "Able C&C Co., Ltd.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "Missha",
+   "name": "All Around Vita C Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "HOMOSALATE",
+    "OCTISALATE",
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "1a7ec673-328a-8924-e063-6294a90a2f3d",
+     "date": "20241205",
+     "labeler": "Able C&C Co., Ltd.",
+     "sites": [
+      "963271750"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "963271750"
+   ]
+  },
+  {
+   "brand": "Missha",
+   "name": "Glow Dewy Hydrating Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "48f5e9ab-38e0-f12c-e063-6294a90aab8b",
+     "date": "20260122",
+     "labeler": "Able C&C Co., Ltd.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "Missha",
+   "name": "Glow Weightless Priming Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "HOMOSALATE",
+    "OCTISALATE",
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "48f6361d-d738-62df-e063-6294a90aaac5",
+     "date": "20260122",
+     "labeler": "Able C&C Co., Ltd.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "Missha",
+   "name": "M Perfect Cover BB",
+   "formats": [
+    "Makeup base"
+   ],
+   "actives": [
+    "OCTINOXATE",
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "62578212-e071-4b5d-e063-6294a90a8436",
+     "date": "20261211",
+     "labeler": "Able C&C Co., Ltd.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "62578df6-2887-7b1e-e063-6394a90aeaa3",
+     "date": "20261211",
+     "labeler": "Able C&C Co., Ltd.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "6258307e-ce28-fd1f-e063-6394a90a71b8",
+     "date": "20261211",
+     "labeler": "Able C&C Co., Ltd.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "62584705-f3af-1299-e063-6394a90ad699",
+     "date": "20261211",
+     "labeler": "Able C&C Co., Ltd.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "6258e050-1fc9-9f0b-e063-6394a90ae219",
+     "date": "20261211",
+     "labeler": "Able C&C Co., Ltd.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "6259381d-21b8-1350-e063-6394a90a4438",
+     "date": "20261211",
+     "labeler": "Able C&C Co., Ltd.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "6259313b-9c0b-0146-e063-6294a90ad433",
+     "date": "20261211",
+     "labeler": "Able C&C Co., Ltd.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "49fb7346-b7f5-4ba8-e063-6294a90a2cf5",
+     "date": "20260911",
+     "labeler": "Able C&C Co., Ltd.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "4a24a55b-d3a4-3092-e063-6394a90a832f",
+     "date": "20260911",
+     "labeler": "Able C&C Co., Ltd.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "4a250070-6d6b-7c20-e063-6294a90a90e4",
+     "date": "20260911",
+     "labeler": "Able C&C Co., Ltd.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "4a25232d-0236-c107-e063-6394a90a55cf",
+     "date": "20260911",
+     "labeler": "Able C&C Co., Ltd.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "4a254907-9ef9-e6c3-e063-6394a90a1741",
+     "date": "20260911",
+     "labeler": "Able C&C Co., Ltd.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "4a25692d-df90-322f-e063-6294a90a4622",
+     "date": "20260911",
+     "labeler": "Able C&C Co., Ltd.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "4a25912c-5b28-50f7-e063-6294a90a897d",
+     "date": "20260911",
+     "labeler": "Able C&C Co., Ltd.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "49fb0a82-b3ef-9784-e063-6294a90a0676",
+     "date": "20260910",
+     "labeler": "Able C&C Co., Ltd.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "48f73555-79ce-ae27-e063-6394a90ad41f",
+     "date": "20260910",
+     "labeler": "Able C&C Co., Ltd.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "690177857"
+   ]
+  },
+  {
+   "brand": "Mistine",
+   "name": "UV Defense Face Crystal Sunscreen Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "4b9a8f28-9043-8fb7-e063-6294a90a34d3",
+     "date": "20260226",
+     "labeler": "BETTER INVENTION LTD",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Mistine",
+   "name": "UV Defense Face Mineral Sunscreen Lotion",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "4b9a9efe-9aba-0ed0-e063-6394a90a2c6b",
+     "date": "20260226",
+     "labeler": "BETTER INVENTION LTD",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Mistine",
+   "name": "UV Defense Face Moisturizer Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "4b9a9303-662f-9614-e063-6294a90a6b51",
+     "date": "20260224",
+     "labeler": "BETTER INVENTION LTD",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Mizon",
+   "name": "Snail Repair Intensive BB",
+   "formats": [
+    "Makeup base"
+   ],
+   "actives": [
+    "OCTISALATE",
+    "OCTOCRYLENE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "4d206947-1e89-7ef1-e063-6394a90a7d07",
+     "date": "20260316",
+     "labeler": "PFD Co.,Ltd.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "4d207687-b58f-916d-e063-6394a90a737f",
+     "date": "20260316",
+     "labeler": "PFD Co.,Ltd.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "4d20a060-fedd-d2f2-e063-6294a90a5cc0",
+     "date": "20260316",
+     "labeler": "PFD Co.,Ltd.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "4d210edf-0966-87c8-e063-6394a90a30c7",
+     "date": "20260316",
+     "labeler": "PFD Co.,Ltd.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "4cd0a8a7-11aa-e168-e063-6394a90a2ff2",
+     "date": "20260312",
+     "labeler": "PFD Co.,Ltd.",
+     "sites": [
+      "690177857"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "690177857"
+   ]
+  },
+  {
+   "brand": "Nature Republic",
+   "name": "California Aloe Fresh Powdery Sun Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "aa10dbbf-97b3-4258-bbd3-0d8cc9935e12",
+     "date": "20260113",
+     "labeler": "NATURE REPUBLIC CO., LTD.",
+     "sites": [
+      "963271763"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271763"
+   ]
+  },
+  {
+   "brand": "NIDA",
+   "name": "Invisible Fit Sun Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "49eca4f2-aae3-a0d5-e063-6394a90ab25f",
+     "date": "20261218",
+     "labeler": "Proso Corp",
+     "sites": [
+      "963271763"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271763"
+   ]
+  },
+  {
+   "brand": "NIDA",
+   "name": "Invisible Fit Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "47ed3b62-45ef-b67a-e063-6294a90a317b",
+     "date": "20260108",
+     "labeler": "Proso Corp",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "numbuzin",
+   "name": "No.9 NAD Bio Super Defense Glow Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "32bfb17c-5535-c016-e063-6394a90a1814",
+     "date": "20260209",
+     "labeler": "BENOW BEAUTY INC",
+     "sites": [
+      "172198223"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "172198223"
+   ]
+  },
+  {
+   "brand": "O HUI",
+   "name": "Day Shield Perfect Sun Black Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "OCTISALATE",
+    "OCTOCRYLENE",
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "52ba9423-8b9b-38f7-e063-6394a90a95da",
+     "date": "20260526",
+     "labeler": "LG H&H Co., Ltd.",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    },
+    {
+     "setid": "f8361aa8-c3ad-0c47-e053-6394a90a6ab0",
+     "date": "20250101",
+     "labeler": "LG H&H Co., Ltd.",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    },
+    {
+     "setid": "f8377d02-6c58-c240-e053-6294a90a44c0",
+     "date": "20250101",
+     "labeler": "fmg Co.Ltd",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "690188305"
+   ]
+  },
+  {
+   "brand": "O HUI",
+   "name": "Sun Science Ideal Cover Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "TITANIUM DIOXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "c15ffd23-271d-458d-9048-9bc50331d5d7",
+     "date": "20260123",
+     "labeler": "LG Household and Healthcare, Inc.",
+     "sites": [
+      "172198223"
+     ],
+     "others": [],
+     "spf": 40
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "172198223"
+   ]
+  },
+  {
+   "brand": "O HUI",
+   "name": "Ultimate Cover CC Cushion Compact",
+   "formats": [
+    "Cushion"
+   ],
+   "actives": [
+    "ENSULIZOLE",
+    "TITANIUM DIOXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "d307471c-6cc6-ce48-e053-2995a90a3e02",
+     "date": "20260702",
+     "labeler": "LG H&H Co., Ltd.",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "d2f9c54b-ac4e-5141-e053-2a95a90aa2b8",
+     "date": "20260630",
+     "labeler": "LG H&H Co., Ltd.",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "d3078dd2-ae9c-d81a-e053-2a95a90a47bf",
+     "date": "20250101",
+     "labeler": "fmg Co.Ltd",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "d3078dd2-ae9e-d81a-e053-2a95a90a47bf",
+     "date": "20250101",
+     "labeler": "fmg Co.Ltd",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "690188305"
+   ]
+  },
+  {
+   "brand": "OBgE",
+   "name": "Pore-Zero Oil Control Sun Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "67209e46-1b7a-42df-b31f-fcb3cefbd7e1",
+     "date": "20261209",
+     "labeler": "Adapt Inc.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "OrgaPlus",
+   "name": "Ultra Pure Sun EX Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "OCTINOXATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "b686ef63-7eee-4a4d-a559-417d8b09cc4f",
+     "date": "20250205",
+     "labeler": "BLUEZONWIDE CO.,LTD",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "d3c422f6-a83d-48fc-94fc-2749666426c8",
+     "date": "20250205",
+     "labeler": "BLUEZONWIDE CO.,LTD",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "P.CALM",
+   "name": "Water Barrier Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "44ea9fb4-8e01-6969-e063-6294a90a6a94",
+     "date": "20261208",
+     "labeler": "LIFE WITHCORPORATION Inc.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "PRVWORA",
+   "name": "Ultra Defense Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "OCTINOXATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "50cf1d88-3e7e-47b7-816a-3d579bde0a6a",
+     "date": "20260404",
+     "labeler": "Cellarkbio Inc.",
+     "sites": [
+      "696834174"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "696834174"
+   ]
+  },
+  {
+   "brand": "Puttisu",
+   "name": "Sun Cushion",
+   "formats": [
+    "Cushion"
+   ],
+   "actives": [
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "a032331a-6724-d2cd-e053-2995a90ac15a",
+     "date": "20241219",
+     "labeler": "Jellycup, Inc.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "RBGROUP",
+   "name": "Body Glaze Essence Sunscreen",
+   "formats": [
+    "Mist"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "2a017658-f5ff-d374-e063-6394a90aa5cc",
+     "date": "20251021",
+     "labeler": "RBGROUP Co., Ltd",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "RBGROUP",
+   "name": "Dear Sun Tone Perfecting SPF Cushion",
+   "formats": [
+    "Cushion"
+   ],
+   "actives": [
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "80748647-e0ea-46dc-8ee2-a0ad77c4b19d",
+     "date": "20251216",
+     "labeler": "RBGROUP Co., Ltd",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "690081646"
+   ]
+  },
+  {
+   "brand": "RBGROUP",
+   "name": "Keith Haring Tone Blur Essence Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "1d578196-c785-9914-e063-6394a90a0533",
+     "date": "20251021",
+     "labeler": "RBGROUP Co., Ltd",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "RBGROUP",
+   "name": "Luminous Aqua Sunscreen Mist",
+   "formats": [
+    "Mist"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "29fc0c2b-8d10-8704-e063-6394a90ad504",
+     "date": "20251021",
+     "labeler": "RBGROUP Co., Ltd",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "RBGROUP",
+   "name": "Miffy Sunny Defense SPF Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "24802b17-c0ba-1075-e063-6394a90addd5",
+     "date": "20251021",
+     "labeler": "RBGROUP Co., Ltd",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "RBGROUP",
+   "name": "Miffy Tone Perfecting SPF Cushion",
+   "formats": [
+    "Cushion"
+   ],
+   "actives": [
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "98a2906d-61e2-4627-a695-a20f10872f9a",
+     "date": "20251216",
+     "labeler": "RBGROUP Co., Ltd",
+     "sites": [
+      "690081646"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "690081646"
+   ]
+  },
+  {
+   "brand": "RBGROUP",
+   "name": "Paul Frank Sunny Defense SPF Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "26345203-3393-60ba-e063-6394a90a7e92",
+     "date": "20251021",
+     "labeler": "RBGROUP Co., Ltd",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "RBGROUP",
+   "name": "Sunny Defense SPF Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "18632155-5feb-5759-e063-6294a90ab88c",
+     "date": "20251021",
+     "labeler": "RBGROUP Co., Ltd",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "RBGROUP",
+   "name": "Sunny Defense Sunscreen Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "262450f0-c4a1-dcca-e063-6394a90ae3cd",
+     "date": "20251117",
+     "labeler": "RBGROUP Co., Ltd",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "RBGROUP",
+   "name": "Tone Blur Essence Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "1814b5e7-5bbf-df16-e063-6294a90a96c4",
+     "date": "20251117",
+     "labeler": "RBGROUP Co., Ltd",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "Rejuran",
+   "name": "Skin Barrier Sun",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "5dde7a00-33a6-fad3-e063-6294a90a1fbb",
+     "date": "20261015",
+     "labeler": "Pharmaresearch USA, Inc.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Rejuran",
+   "name": "Skin Barrier Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "5ddc4775-41dc-0143-e063-6394a90a8b75",
+     "date": "20261014",
+     "labeler": "Pharmaresearch USA, Inc.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Round Lab",
+   "name": "Birch Juice Moisturizing UVLOCK Sun Cushion",
+   "formats": [
+    "Cushion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "26407b83-b417-6450-e063-6294a90ad2b1",
+     "date": "20261208",
+     "labeler": "SEORIN COMPANY Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Round Lab",
+   "name": "Birch Juice Moisturizing UVLOCK Sun Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "26442417-f238-1fc3-e063-6394a90a6f82",
+     "date": "20261208",
+     "labeler": "SEORIN COMPANY Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Round Lab",
+   "name": "Birch Juice Moisturizing UVLOCK Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "BEMOTRIZINOL",
+    "ENSULIZOLE",
+    "HOMOSALATE",
+    "OCTISALATE"
+   ],
+   "labels": [
+    {
+     "setid": "4260e410-d2d5-71b4-e063-6294a90a05b8",
+     "date": "20261208",
+     "labeler": "SEORIN COMPANY Co., Ltd.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": 45
+    },
+    {
+     "setid": "611c9682-d3ef-67e2-e063-6394a90a5056",
+     "date": "20261125",
+     "labeler": "SEORIN COMPANY Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": 50
+    },
+    {
+     "setid": "228dcd68-aaba-0451-e063-6394a90a8ad0",
+     "date": "20260420",
+     "labeler": "SEORIN COMPANY Co., Ltd.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693",
+    "963271745"
+   ]
+  },
+  {
+   "brand": "skinnplus",
+   "name": "Ultra Soother Dry-Touch Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "4dbc1035-c41c-308c-e063-6394a90a36c4",
+     "date": "20261218",
+     "labeler": "skinnplus",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Solmed",
+   "name": "Sunscreen Face Shield",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "31b077cc-32b9-78e6-e063-6394a90a155a",
+     "date": "20261217",
+     "labeler": "FEELFREE LLC",
+     "sites": [
+      "688329887"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "688329887"
+   ]
+  },
+  {
+   "brand": "Some By Mi",
+   "name": "Truecica Aqua Calming Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "4d42d5aa-d12e-1086-e063-6294a90a12df",
+     "date": "20260317",
+     "labeler": "PERENNEBELL Co., Ltd.",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "Some By Mi",
+   "name": "V10 Hyal Air Fit Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "fe2148db-9020-9343-e053-6294a90adf70",
+     "date": "20261201",
+     "labeler": "PERENNEBELL",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "Some By Mi",
+   "name": "V10 Hyal Lip Sun Protector",
+   "formats": [
+    "Lip"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE"
+   ],
+   "labels": [
+    {
+     "setid": "2dc25afb-a171-f1f2-e063-6294a90ae333",
+     "date": "20261201",
+     "labeler": "PERENNEBELL Co., Ltd",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "2dc285ad-08cd-14e6-e063-6294a90a24fc",
+     "date": "20261201",
+     "labeler": "PERENNEBELL Co., Ltd",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "3690af2b-fe22-3a9a-e063-6294a90a709d",
+     "date": "20261201",
+     "labeler": "PERENNEBELL Co., Ltd.",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "Stellar Bloom",
+   "name": "Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "53b6f462-8e44-76e0-e063-6394a90a00f8",
+     "date": "20261001",
+     "labeler": "NAMIN INTERNATIONAL Co., Ltd.",
+     "sites": [
+      "688201272"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "688201272"
+   ]
+  },
+  {
+   "brand": "su:m37°",
+   "name": "Micro Active Daily Moisture Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "2eea94e1-2409-8ad6-e063-6294a90a5df8",
+     "date": "20250303",
+     "labeler": "LG HOUSEHOLD & HEALTH CARE LTD.",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "690188305"
+   ]
+  },
+  {
+   "brand": "Sun Does Matter",
+   "name": "Daily Face Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE",
+    "TITANIUM DIOXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "553687d8-d4e1-8361-e063-6294a90a24fe",
+     "date": "20260627",
+     "labeler": "Sundoesmatter Company Inc.",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "Sungboon Editor",
+   "name": "Daily Invisible Blurring Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "42325963-0917-43c4-8fe0-130336c7fa81",
+     "date": "20260602",
+     "labeler": "Olive International Inc.",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "Sungboon Editor",
+   "name": "Hydro Booster Moisture Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "4ea2292a-571c-475c-a64c-cbdd1f51f242",
+     "date": "20260602",
+     "labeler": "Olive International Co., Ltd.",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "Thank You Farmer",
+   "name": "Sun Project Moisture Sun Cream",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTINOXATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "300d8526-0daf-2255-e063-6394a90a21b1",
+     "date": "20260505",
+     "labeler": "THANK YOU FARMER CO., LTD",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "20a83f02-d851-4aac-e063-6394a90ae1a6",
+     "date": "20260113",
+     "labeler": "THANK YOU FARMER CO., LTD",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "Thank You Farmer",
+   "name": "Sun Project Rice Tinted Mineral Sun Cream",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "30086b1e-d876-2528-e063-6294a90a4e9f",
+     "date": "20260504",
+     "labeler": "THANK YOU FARMER CO., LTD",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "20a44597-3d44-f0ea-e063-6294a90a903d",
+     "date": "20260503",
+     "labeler": "THANK YOU FARMER CO., LTD",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "Thank You Farmer",
+   "name": "Sun Project Silky Calming Sun Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "49947114-5137-dc45-e063-6394a90ad9d0",
+     "date": "20260422",
+     "labeler": "THANK YOU FARMER CO., LTD",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "Thank You Farmer",
+   "name": "Sun Project Soothing Sun",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTINOXATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "300ab1bc-9c11-c2f0-e063-6394a90aa853",
+     "date": "20260506",
+     "labeler": "THANK YOU FARMER CO., LTD",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "3009df84-4ca7-e170-e063-6294a90a1578",
+     "date": "20260505",
+     "labeler": "THANK YOU FARMER CO., LTD",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "20a60051-d57c-a341-e063-6394a90a9243",
+     "date": "20260113",
+     "labeler": "THANK YOU FARMER CO., LTD",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "Thank You Farmer",
+   "name": "Sun Project Water Sun Cream",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "5004126b-0a9c-21fb-e063-6294a90a5237",
+     "date": "20260421",
+     "labeler": "THANK YOU FARMER CO., LTD",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "The Face Shop",
+   "name": "Cushion CC Total Cover",
+   "formats": [
+    "Cushion"
+   ],
+   "actives": [
+    "ENSULIZOLE",
+    "TITANIUM DIOXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "d30a7ecc-ea54-d1b9-e053-2995a90a7017",
+     "date": "20250101",
+     "labeler": "LG H&H Co., Ltd.",
+     "sites": [
+      "690188305"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "690188305"
+   ]
+  },
+  {
+   "brand": "Tibena",
+   "name": "Always Real Sun Block",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "2aafbd33-710a-201e-e063-6294a90ab1bb",
+     "date": "20261217",
+     "labeler": "KONAD CO LTD",
+     "sites": [
+      "688329887"
+     ],
+     "others": [],
+     "spf": 45
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "688329887"
+   ]
+  },
+  {
+   "brand": "Tibena",
+   "name": "Every Day Real Sun Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "2ab09ad7-0295-20ac-e063-6394a90afffe",
+     "date": "20261108",
+     "labeler": "KONAD CO LTD",
+     "sites": [
+      "688329887"
+     ],
+     "others": [],
+     "spf": 52
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "688329887"
+   ]
+  },
+  {
+   "brand": "Tibena",
+   "name": "Every Day Real Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTINOXATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "3822e87a-ae98-2655-e063-6394a90ab15c",
+     "date": "20260926",
+     "labeler": "KONAD CO LTD",
+     "sites": [
+      "688329887"
+     ],
+     "others": [],
+     "spf": 50
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "688329887"
+   ]
+  },
+  {
+   "brand": "TIRTIR",
+   "name": "Sun Bouncy Glow Lip Balm",
+   "formats": [
+    "Lip"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "4d31038e-a032-3ce9-e063-6394a90a889d",
+     "date": "20260316",
+     "labeler": "COSMAX USA",
+     "sites": [
+      "010990210"
+     ],
+     "others": [],
+     "spf": 30
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "010990210"
+   ]
+  },
+  {
+   "brand": "Tocobo",
+   "name": "Bio Watery Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "2f7eb413-ff49-711d-e063-6394a90ad6dc",
+     "date": "20261218",
+     "labeler": "PICTON CO., Ltd.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "3a7db6f4-66fd-4473-e063-6394a90a886e",
+     "date": "20261218",
+     "labeler": "PICTON CO., Ltd.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "4129e00b-951d-adbf-e063-6294a90a675e",
+     "date": "20261218",
+     "labeler": "PICTON CO., Ltd.",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "Tocobo",
+   "name": "Blur Finish Sun Cushion Cotton Blue",
+   "formats": [
+    "Cushion"
+   ],
+   "actives": [
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE",
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "4d6ddee3-9a76-6c9c-e063-6394a90a1529",
+     "date": "20260629",
+     "labeler": "PICTON Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral and chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Tocobo",
+   "name": "Cotton Airy Sun Stick",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "2f7e7ef4-c3ac-4c26-e063-6394a90a9e42",
+     "date": "20261218",
+     "labeler": "PICTON CO., Ltd.",
+     "sites": [
+      "963271763"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "412975d8-0b8b-23bf-e063-6294a90a5568",
+     "date": "20261218",
+     "labeler": "PICTON CO., Ltd.",
+     "sites": [
+      "963271763"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "35af90d3-dfe1-30dc-e063-6294a90a10a5",
+     "date": "20260705",
+     "labeler": "PICTON CO., Ltd.",
+     "sites": [
+      "963271763"
+     ],
+     "others": [],
+     "spf": null
+    },
+    {
+     "setid": "55364026-c55a-b370-e063-6294a90ae0d1",
+     "date": "20260627",
+     "labeler": "PICTON CO., Ltd.",
+     "sites": [
+      "963271763"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "963271763"
+   ]
+  },
+  {
+   "brand": "TONEfit SUN",
+   "name": "Sebum Control Vegan Sunscreen",
+   "formats": [
+    "Stick"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "506b96ae-eb2a-edad-e063-6294a90a470e",
+     "date": "20260427",
+     "labeler": "Hankook Cosmetics Manufacturing Co.,Ltd_Eumseong Factory",
+     "sites": [
+      "688235645"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "688235645"
+   ]
+  },
+  {
+   "brand": "TONEfit SUN",
+   "name": "Ultra Moisturizing Vegan Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "4ec58c23-16b1-03bb-e063-6394a90a46c0",
+     "date": "20260406",
+     "labeler": "Hankook Cosmetics Manufacturing Co.,Ltd_Eumseong Factory",
+     "sites": [
+      "688235645"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "688235645"
+   ]
+  },
+  {
+   "brand": "Torriden",
+   "name": "Dive In 5D Hyaluronic Acid Sun Serum",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE"
+   ],
+   "labels": [
+    {
+     "setid": "6189f21e-e8c4-4b09-e063-6294a90a4d93",
+     "date": "20261130",
+     "labeler": "Torriden Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Torriden",
+   "name": "Dive In 5D Hyaluronic Acid Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE"
+   ],
+   "labels": [
+    {
+     "setid": "618e66b1-862e-02a3-e063-6294a90a2d4f",
+     "date": "20261201",
+     "labeler": "Torriden Co., Ltd.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Tosowoong",
+   "name": "Rice Glow Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "3e9120fd-1c2f-1546-e063-6394a90a9e46",
+     "date": "20261217",
+     "labeler": "MANTONG Co., Ltd.",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "Touch in Sol",
+   "name": "No Poreblem Airbrushed Primer",
+   "formats": [
+    "Makeup base"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "4685ff24-0bb0-3502-e063-6394a90abfee",
+     "date": "20260129",
+     "labeler": "BONNE Co., Ltd",
+     "sites": [
+      "695951708"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "695951708"
+   ]
+  },
+  {
+   "brand": "UV Defense me.",
+   "name": "UV Defense Me. Matte Airy-Fit Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "459f2b8d-453c-4dee-e063-6394a90a4509",
+     "date": "20251210",
+     "labeler": "MAGNIF CO., LTD",
+     "sites": [
+      "963271745"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "963271745"
+   ]
+  },
+  {
+   "brand": "Vitaran",
+   "name": "Rejuvena Suncare",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE"
+   ],
+   "labels": [
+    {
+     "setid": "4cb7af72-49f6-0738-e063-6394a90a79eb",
+     "date": "20260312",
+     "labeler": "BR PHARM CO. , Ltd.",
+     "sites": [
+      "557782379"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "557782379"
+   ]
+  },
+  {
+   "brand": "Wellage",
+   "name": "Real Hyaluronic Watery Glow Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "AVOBENZONE",
+    "HOMOSALATE",
+    "OCTISALATE",
+    "OCTOCRYLENE"
+   ],
+   "labels": [
+    {
+     "setid": "37aa2f7b-afa4-5cc9-e063-6294a90ae741",
+     "date": "20261217",
+     "labeler": "Hugel, Inc.",
+     "sites": [
+      "689049693"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Chemical",
+   "sites": [
+    "689049693"
+   ]
+  },
+  {
+   "brand": "Whamisa",
+   "name": "Organic Pear Blossom Sunscreen",
+   "formats": [
+    "Cream or lotion"
+   ],
+   "actives": [
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "34f9688d-efa1-1d3f-e063-6294a90ab127",
+     "date": "20260323",
+     "labeler": "ENS KOREA Co., Ltd.",
+     "sites": [
+      "696716579"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "696716579"
+   ]
+  },
+  {
+   "brand": "Whamisa",
+   "name": "Organic Pear Blossom Sunscreen Powder",
+   "formats": [
+    "Powder"
+   ],
+   "actives": [
+    "TITANIUM DIOXIDE",
+    "ZINC OXIDE"
+   ],
+   "labels": [
+    {
+     "setid": "34f9688d-efa1-1d3f-e063-6294a90ab127",
+     "date": "20260323",
+     "labeler": "ENS KOREA Co., Ltd.",
+     "sites": [
+      "696716579"
+     ],
+     "others": [],
+     "spf": null
+    }
+   ],
+   "type": "Mineral",
+   "sites": [
+    "696716579"
+   ]
+  }
+ ]
+}

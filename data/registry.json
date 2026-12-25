@@ -1,0 +1,351 @@
+{
+ "checked": "2026-12-25",
+ "source": "https://www.accessdata.fda.gov/scripts/cder/drls/default.cfm",
+ "companies": [
+  {
+   "slug": "cosmax",
+   "name": "Cosmax",
+   "sites": [
+    {
+     "duns": "689049693",
+     "registered": "Cosmax, Inc.",
+     "town": "Hwaseong, Gyeonggi",
+     "address": "46 Jeyakgongdan 2-gil, Hyangnam-eup, Manse-gu, Hwaseong, Gyeonggi 18622",
+     "until": "2027-12-31",
+     "lat": 37.13,
+     "lon": 126.92
+    }
+   ]
+  },
+  {
+   "slug": "kolmar-korea",
+   "name": "Kolmar Korea",
+   "sites": [
+    {
+     "duns": "963271745",
+     "registered": "Kolmar Korea Co., Ltd",
+     "town": "Sejong",
+     "short": "Sejong plant",
+     "address": "22-17 Sandan-gil, Jeonui-myeon, Sejong 30003",
+     "until": "2027-12-31",
+     "lat": 36.685,
+     "lon": 127.2
+    },
+    {
+     "duns": "963271750",
+     "registered": "Kolmar Korea Co., Ltd. Gwanjeong 2 factory",
+     "town": "Sejong",
+     "short": "Gwanjeong 2 plant",
+     "address": "21-164 Sandan-gil, Jeonui-myeon, Sejong 30003",
+     "until": "2027-12-31",
+     "lat": 36.675,
+     "lon": 127.21
+    },
+    {
+     "duns": "963271763",
+     "registered": "Kolmar Korea Co., Ltd. Bucheon Factory",
+     "town": "Bucheon, Gyeonggi",
+     "short": "Bucheon plant",
+     "address": "157 Pyeongcheon-ro 850beon-gil, Wonmi-gu, Bucheon, Gyeonggi 14487",
+     "until": "2027-12-31",
+     "lat": 37.5,
+     "lon": 126.78
+    }
+   ]
+  },
+  {
+   "slug": "rebom",
+   "name": "reBom",
+   "sites": [
+    {
+     "duns": "695951708",
+     "registered": "Rebom Co., Ltd.",
+     "town": "Sejong",
+     "address": "6 Myeonghaksandanseo-ro, Yeondong-myeon, Sejong 30068",
+     "until": "2027-12-31",
+     "lat": 36.55,
+     "lon": 127.33
+    }
+   ]
+  },
+  {
+   "slug": "fmg",
+   "name": "fmg",
+   "sites": [
+    {
+     "duns": "690188305",
+     "registered": "fmg Co. Ltd",
+     "town": "Chuncheon, Gangwon",
+     "address": "72 Toegyegongdan-gil, Chuncheon, Gangwon 24427",
+     "until": "2026-12-31",
+     "lat": 37.85,
+     "lon": 127.73
+    }
+   ]
+  },
+  {
+   "slug": "cit",
+   "name": "Cit",
+   "sites": [
+    {
+     "duns": "690081646",
+     "registered": "Cit Co., Ltd.",
+     "town": "Dangjin, Chungnam",
+     "address": "110 Hapdeoksandan 1-ro, Hapdeok-eup, Dangjin, Chungnam 31810",
+     "until": "2027-12-31",
+     "lat": 36.8,
+     "lon": 126.78
+    }
+   ]
+  },
+  {
+   "slug": "hanacos",
+   "name": "Hanacos",
+   "sites": [
+    {
+     "duns": "690177857",
+     "registered": "Hanacos Co., Ltd.",
+     "town": "Hoengseong, Gangwon",
+     "address": "160 Deoksong-ro, Dunnae-myeon, Hoengseong, Gangwon 25266",
+     "until": "2027-12-31",
+     "lat": 37.51,
+     "lon": 128.21
+    }
+   ]
+  },
+  {
+   "slug": "konad",
+   "name": "Konad",
+   "sites": [
+    {
+     "duns": "688329887",
+     "registered": "Konad Co Ltd",
+     "town": "Incheon",
+     "address": "92 Namdongseo-ro, Namdong-gu, Incheon 21697",
+     "until": "2026-12-31",
+     "lat": 37.4,
+     "lon": 126.7
+    }
+   ]
+  },
+  {
+   "slug": "natuzen",
+   "name": "Natuzen",
+   "sites": [
+    {
+     "duns": "688201272",
+     "registered": "Natuzen Co., Ltd.",
+     "town": "Incheon",
+     "address": "289 Namdongdong-ro, Namdong-gu, Incheon 21639",
+     "until": "2027-12-31",
+     "lat": 37.41,
+     "lon": 126.72
+    }
+   ]
+  },
+  {
+   "slug": "aekyung",
+   "name": "Aekyung Industrial",
+   "sites": [
+    {
+     "duns": "690511126",
+     "registered": "Aekyung Industrial Co., Ltd.",
+     "town": "Cheongyang, Chungnam",
+     "address": "1547-9 Chungui-ro, Jeongsan-myeon, Cheongyang, Chungnam 33353",
+     "until": "2026-12-31",
+     "lat": 36.41,
+     "lon": 126.95
+    }
+   ]
+  },
+  {
+   "slug": "englewood-lab-korea",
+   "name": "Englewood Lab Korea",
+   "sites": [
+    {
+     "duns": "690104005",
+     "registered": "Engle Wood Lab Korea Co., Ltd.",
+     "town": "Incheon",
+     "address": "18 Namdong-daero 425beon-gil, Namdong-gu, Incheon 21629",
+     "until": "2027-12-31",
+     "lat": 37.4,
+     "lon": 126.7
+    }
+   ]
+  },
+  {
+   "slug": "ucl",
+   "name": "UCL",
+   "sites": [
+    {
+     "duns": "696364043",
+     "registered": "UCL Co., Ltd.",
+     "town": "Incheon",
+     "address": "101 Songdomirae-ro, Yeonsu-gu, Incheon 21989",
+     "until": "2027-12-31",
+     "lat": 37.38,
+     "lon": 126.65
+    }
+   ]
+  },
+  {
+   "slug": "ilabs-korea",
+   "name": "iLabs Korea",
+   "sites": [
+    {
+     "duns": "694185577",
+     "registered": "iLABS KOREA Co., Ltd.",
+     "town": "Incheon",
+     "address": "61 Hambangmoe-ro 401beon-gil, Namdong-gu, Incheon 21638",
+     "until": "2027-12-31",
+     "lat": 37.4,
+     "lon": 126.71
+    }
+   ]
+  },
+  {
+   "slug": "otcm",
+   "name": "OTCM Janghang",
+   "sites": [
+    {
+     "duns": "696834174",
+     "registered": "OTCM Janghang Factory",
+     "town": "Seocheon, Chungnam",
+     "address": "1000-1 Oknam-ri, Janghang-eup, Seocheon 33658",
+     "until": "2027-12-31",
+     "lat": 36.01,
+     "lon": 126.69
+    }
+   ]
+  },
+  {
+   "slug": "hankook-cosmetics",
+   "name": "Hankook Cosmetics Manufacturing",
+   "sites": [
+    {
+     "duns": "688235645",
+     "registered": "Hankook Cosmetics Manufacturing Co., Ltd. Eumseong Factory",
+     "town": "Eumseong, Chungbuk",
+     "address": "74 Daeseong-ro 547beon-gil, Samseong-myeon, Eumseong, Chungbuk 27651",
+     "until": "2027-12-31",
+     "lat": 37.02,
+     "lon": 127.48
+    }
+   ]
+  },
+  {
+   "slug": "ens-korea",
+   "name": "ENS Korea",
+   "sites": [
+    {
+     "duns": "696716579",
+     "registered": "ENS Korea Co., Ltd.",
+     "town": "Namyangju, Gyeonggi",
+     "address": "244-13 Biryong-ro, Hwado-eup, Namyangju, Gyeonggi 12035",
+     "until": "2026-12-31",
+     "lat": 37.65,
+     "lon": 127.31
+    }
+   ]
+  },
+  {
+   "slug": "cosmocos",
+   "name": "Cosmocos",
+   "sites": [
+    {
+     "duns": "689387376",
+     "registered": "Cosmocos Co., Ltd",
+     "town": "Incheon",
+     "address": "404 Aenggogae-ro, Namdong-gu, Incheon 21698",
+     "until": "2026-12-31",
+     "lat": 37.39,
+     "lon": 126.7
+    }
+   ]
+  },
+  {
+   "slug": "aqualex",
+   "name": "Aqualex",
+   "sites": [
+    {
+     "duns": "687515213",
+     "registered": "Aqualex",
+     "town": "Seongnam, Gyeonggi",
+     "address": "Rm 203, 27 Dunchon-daero 457beon-gil, Jungwon-gu, Seongnam, Gyeonggi 13219",
+     "until": "2027-12-31",
+     "lat": 37.43,
+     "lon": 127.17
+    }
+   ]
+  },
+  {
+   "slug": "br-pharm",
+   "name": "BR Pharm",
+   "sites": [
+    {
+     "duns": "557782379",
+     "registered": "BR Pharm Co., Ltd.",
+     "town": "Wonju, Gangwon",
+     "address": "13 Sinpyeong-ro, Jijeong-myeon, Wonju 26348",
+     "until": "2026-12-31",
+     "lat": 37.37,
+     "lon": 127.83
+    }
+   ]
+  }
+ ],
+ "abroad": [
+  {
+   "slug": "englewood-lab",
+   "name": "Englewood Lab, Inc.",
+   "sites": [
+    {
+     "duns": "172198223",
+     "registered": "Englewood Lab, Inc.",
+     "town": "Totowa, New Jersey",
+     "address": "20 Campus Road, Totowa, NJ 07512, USA",
+     "until": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "slug": "cosmax-usa",
+   "name": "Cosmax USA",
+   "sites": [
+    {
+     "duns": "010990210",
+     "registered": "Cosmax USA, Corporation",
+     "town": "Carteret, New Jersey",
+     "address": "300 Milik Street, Carteret, NJ 07008, USA",
+     "until": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "slug": "hk-kolmar-canada",
+   "name": "HK Kolmar Canada",
+   "sites": [
+    {
+     "duns": "243501959",
+     "registered": "HK Kolmar Canada, Inc",
+     "town": "Barrie, Ontario",
+     "address": "149 Victoria St., Barrie, ON L4N 2J6, Canada",
+     "until": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "slug": "hk-kolmar-usa",
+   "name": "HK Kolmar USA",
+   "sites": [
+    {
+     "duns": "809172885",
+     "registered": "HK Kolmar USA, LLC",
+     "town": "Olyphant, Pennsylvania",
+     "address": "102 Life Science Drive, Olyphant, PA 18447, USA",
+     "until": "2026-12-31"
+    }
+   ]
+  }
+ ]
+}
