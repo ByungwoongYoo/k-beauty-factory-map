@@ -4,6 +4,7 @@ import collections, datetime, html, json, math, pathlib, re, shutil
 
 ROOT = pathlib.Path(__file__).resolve().parent
 OUT = ROOT / "docs"
+GSC_FILE = "google3022b68cdad9128c.html"
 BASE = "https://byungwoongyoo.github.io/k-beauty-factory-map"
 REPO = "https://github.com/ByungwoongYoo/k-beauty-factory-map"
 SITE = "K-Beauty Factory Map"
@@ -450,6 +451,8 @@ def main():
         f"<url><loc>{BASE}/{u}</loc><lastmod>{META['read']}</lastmod></url>" for u in urls) + "</urlset>\n", encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
     (OUT / ".nojekyll").write_text("")
+    # Google Search Console ownership file. Keep it: deleting it drops the verified status.
+    (OUT / GSC_FILE).write_text(f"google-site-verification: {GSC_FILE}")
     print(len(urls), "pages;", len(F_PAGES), "factories,", len(B_PAGES), "brands with a page;", len(BRANDS), "brands,", len(KOREAN), "Korean companies")
 
 
