@@ -128,7 +128,7 @@ def page(path, title, desc, body, up="", ld=None, extra=""):
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}">
 <meta property="og:site_name" content="{SITE}">
-<meta name="theme-color" content="#ffd02b">
+<meta name="theme-color" content="#bfe0ff">
 <link rel="icon" href="{up}assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="{up}assets/fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{up}assets/site.css">

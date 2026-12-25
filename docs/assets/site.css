@@ -2,7 +2,7 @@
 @font-face{font-family:"Sofia Sans";src:url(fonts/sofia-sans-latin-wght-normal.woff2) format("woff2");font-weight:1 1000;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
 @font-face{font-family:"Sofia Sans Extra Condensed";src:url(fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2) format("woff2");font-weight:1 1000;font-display:swap}
 
-:root{color-scheme:light;--sun:#ffd02b;--sun-deep:#f2b900;--ink:#1d1f7a;--soft:#50548f;--paper:#fff;--wash:#eef0fb;--line:#c9cdea;
+:root{color-scheme:light;--sun:#bfe0ff;--sun-deep:#9ccbf5;--ink:#12306b;--soft:#4a628f;--paper:#fff;--wash:#eef6ff;--line:#c8d8ea;
 --display:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;--text:"Sofia Sans",system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
@@ -36,7 +36,7 @@ p{margin:0 0 .8em;text-wrap:pretty;max-width:66ch}
 .find{margin-top:28px;max-width:560px}
 .find label{display:block;font-weight:700;margin-bottom:6px}
 .find input{width:100%;height:62px;border:3px solid var(--ink);border-radius:12px;background:var(--paper);color:var(--ink);font:600 24px/1 var(--text);padding:0 18px}
-.find input::placeholder{color:#8d90bd;font-weight:400}
+.find input::placeholder{color:#7f93b8;font-weight:400}
 .picks{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:12px}
 .picks button{background:none;border:0;padding:4px 0;color:inherit;font:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;cursor:pointer}
 .picks button:hover{text-decoration-thickness:3px}
@@ -90,7 +90,7 @@ p{margin:0 0 .8em;text-wrap:pretty;max-width:66ch}
 .matrix tbody th{font-weight:750;font-size:19px}
 .matrix td span{position:relative;display:grid;place-items:center;width:56px;height:56px;margin:0 auto;font-weight:700;font-variant-numeric:tabular-nums;isolation:isolate}
 .matrix td span::before{content:"";position:absolute;inset:0;margin:auto;width:calc(24px + 30px*var(--s,0));height:calc(24px + 30px*var(--s,0));border-radius:50%;background:var(--sun);z-index:-1}
-.matrix td.none span{color:#a3a6cc;font-weight:400}
+.matrix td.none span{color:#8fa3c2;font-weight:400}
 .matrix td.none span::before{display:none}
 
 /* map */
