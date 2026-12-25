@@ -10,11 +10,13 @@ Which factory makes your Korean sunscreen? In the US, sunscreen is regulated as 
 ```
 python3 data/pull.py         # FDA drug listings + DailyMed labels -> work/
 python3 data/build_data.py   # keep labels naming a plant in Korea -> data/products.json
+python3 data/pull_bemotrizinol.py   # labels listing bemotrizinol -> data/bemotrizinol.json
 python3 build.py             # render docs/ for GitHub Pages
 ```
 
 - `data/registry.json` holds each plant's registered name and address, read from the FDA Drug Establishments Current Registration Site on the date shown in the file.
 - `data/names.py` turns raw listing names into readable brand and product names. Brand names are matched by hand.
+- `data/bemotrizinol_names.json` sorts the bemotrizinol labels by hand. The build stops if a new label isn't in it.
 
 ## What it does not cover
 

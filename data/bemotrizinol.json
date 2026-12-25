@@ -1,0 +1,4579 @@
+{
+ "read": "2026-12-25",
+ "unii": "PWZ1720CBH",
+ "labels": [
+  {
+   "setid": "26d2897f-46a7-52b2-e063-6394a90aed32",
+   "date": "20261208",
+   "version": "4",
+   "labeler": "Supergoop!",
+   "makers": [],
+   "products": [
+    {
+     "name": "Glow Gloss Lip Balm SPF 40 Strawberry Spritz (BEMT)",
+     "ndc": "75936-678",
+     "category": "OTC Monograph Drug",
+     "start": "20261208",
+     "end": null,
+     "actives": [
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "5",
+        "g",
+        "100",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "3",
+        "g",
+        "100",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "3",
+        "g",
+        "100",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "4",
+        "g",
+        "100",
+        "mL",
+        4.0
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Glow Gloss Lip Balm SPF 40 Vanilla Soft Serve (BEMT)",
+     "ndc": "75936-676",
+     "category": "OTC Monograph Drug",
+     "start": "20261208",
+     "end": null,
+     "actives": [
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "5",
+        "g",
+        "100",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "3",
+        "g",
+        "100",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "3",
+        "g",
+        "100",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "4",
+        "g",
+        "100",
+        "mL",
+        4.0
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Glow Gloss Lip Balm SPF 40 Pink Peppermint (BEMT)",
+     "ndc": "75936-677",
+     "category": "OTC Monograph Drug",
+     "start": "20261208",
+     "end": null,
+     "actives": [
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "5",
+        "g",
+        "100",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "3",
+        "g",
+        "100",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "3",
+        "g",
+        "100",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "4",
+        "g",
+        "100",
+        "mL",
+        4.0
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Glow Gloss Lip Balm SPF 40 Caramel Glaze (BEMT)",
+     "ndc": "75936-675",
+     "category": "OTC Monograph Drug",
+     "start": "20250115",
+     "end": null,
+     "actives": [
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "5",
+        "g",
+        "100",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "3",
+        "g",
+        "100",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "4",
+        "g",
+        "100",
+        "mL",
+        4.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "3",
+        "g",
+        "100",
+        "mL",
+        3.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "619727b4-a45f-c86e-e063-6294a90a4519",
+   "date": "20261201",
+   "version": "1",
+   "labeler": "L'Oreal USA Products Inc",
+   "makers": [
+    [
+     "L'OREAL USA PRODUCTS, INC.",
+     "624244349"
+    ]
+   ],
+   "products": [
+    {
+     "name": "CeraVe Developed with Dermatologists Ultra-Light Hydrating Sunscreen Broad Spectrum SPF 30 Body and Face Water Resistant 80 Minutes",
+     "ndc": "82046-644",
+     "category": "OTC Monograph Drug",
+     "start": "20261201",
+     "end": null,
+     "actives": [
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "150",
+        "mg",
+        "1",
+        "mL",
+        15.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "50",
+        "mg",
+        "1",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "OCTOCRYLENE",
+       "5A68WGF6WM",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "61859ac9-cf8e-9803-e063-6294a90a4981",
+   "date": "20261130",
+   "version": "1",
+   "labeler": "Allure Labs",
+   "makers": [
+    [
+     "Allure Labs",
+     "926831603"
+    ]
+   ],
+   "products": [
+    {
+     "name": "SPF 30 Sunscreen Multi Shield Serum",
+     "ndc": "62742-4287",
+     "category": "OTC Monograph Drug",
+     "start": "20261130",
+     "end": null,
+     "actives": [
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "2",
+        "g",
+        "100",
+        "g",
+        2.0
+       ]
+      ],
+      [
+       "ZINC OXIDE",
+       "SOI2LOH54Z",
+       [
+        "16.1",
+        "g",
+        "100",
+        "g",
+        16.1
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "611c9682-d3ef-67e2-e063-6394a90a5056",
+   "date": "20261125",
+   "version": "1",
+   "labeler": "SEORIN COMPANY Co., Ltd.",
+   "makers": [
+    [
+     "Cosmax, Inc.",
+     "689049693"
+    ]
+   ],
+   "products": [
+    {
+     "name": "ROUND LAB Birch Juice Moisturizing UVLOCK SPF50 Broad Spectrum",
+     "ndc": "84616-022",
+     "category": "OTC Monograph Drug",
+     "start": "20261201",
+     "end": null,
+     "actives": [
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "2.5",
+        "g",
+        "100",
+        "mL",
+        2.5
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "2",
+        "g",
+        "100",
+        "mL",
+        2.0
+       ]
+      ],
+      [
+       "ENSULIZOLE",
+       "9YQ9DI1W42",
+       [
+        "3",
+        "g",
+        "100",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "2.7",
+        "g",
+        "100",
+        "mL",
+        2.7
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "1379276d-4bdc-49d9-aeaa-5b109b00a1f3",
+   "date": "20261123",
+   "version": "1",
+   "labeler": "L'Oreal USA Products Inc",
+   "makers": [
+    [
+     "L'OREAL USA PRODUCTS INC.",
+     "624244349"
+    ]
+   ],
+   "products": [
+    {
+     "name": "CeraVe Developed with Dermatologists Ultra-Light Hydrating Sunscreen Broad Spectrum SPF 50 Body and Face Water Resistant",
+     "ndc": "82046-964",
+     "category": "OTC Monograph Drug",
+     "start": "20261123",
+     "end": null,
+     "actives": [
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "150",
+        "mg",
+        "1",
+        "mL",
+        15.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "50",
+        "mg",
+        "1",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "OCTOCRYLENE",
+       "5A68WGF6WM",
+       [
+        "50",
+        "mg",
+        "1",
+        "mL",
+        5.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "60fbb04c-5892-6591-e063-6294a90a5f52",
+   "date": "20261123",
+   "version": "1",
+   "labeler": "Allure Labs",
+   "makers": [
+    [
+     "Allure Labs",
+     "926831603"
+    ]
+   ],
+   "products": [
+    {
+     "name": "SPF 30 Sunscreen Multi Shield Serum",
+     "ndc": "62742-4285",
+     "category": "OTC Monograph Drug",
+     "start": "20261123",
+     "end": null,
+     "actives": [
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "2",
+        "g",
+        "100",
+        "g",
+        2.0
+       ]
+      ],
+      [
+       "ZINC OXIDE",
+       "SOI2LOH54Z",
+       [
+        "16.1",
+        "g",
+        "100",
+        "g",
+        16.1
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "6067fd5d-a94b-443f-e063-6294a90a084f",
+   "date": "20261118",
+   "version": "2",
+   "labeler": "ZECU COSMETICS LLC",
+   "makers": [],
+   "products": [
+    {
+     "name": "ZECU",
+     "ndc": "88037-1406",
+     "category": "OTC Monograph Drug",
+     "start": "20261116",
+     "end": null,
+     "actives": [
+      [
+       "OCTINOXATE",
+       "4Y5P7MUD51",
+       [
+        "5",
+        "g",
+        "100",
+        "g",
+        5.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "2.5",
+        "g",
+        "100",
+        "g",
+        2.5
+       ]
+      ],
+      [
+       "TITANIUM DIOXIDE",
+       "15FIX9V2JP",
+       [
+        "2",
+        "g",
+        "100",
+        "g",
+        2.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "5ab335b5-bb9e-4642-e063-6294a90a3986",
+   "date": "20261111",
+   "version": "2",
+   "labeler": "Guangdong Aimu Biological Technology Co., Ltd",
+   "makers": [
+    [
+     "Guangdong Aimu Biological Technology Co., Ltd",
+     "712647107"
+    ]
+   ],
+   "products": [
+    {
+     "name": "Juyasuyon Invisible Sunscreen",
+     "ndc": "83566-625",
+     "category": "OTC Monograph Drug",
+     "start": "20261111",
+     "end": null,
+     "actives": [
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "10",
+        "g",
+        "100",
+        "g",
+        10.0
+       ]
+      ],
+      [
+       "OCTOCRYLENE",
+       "5A68WGF6WM",
+       [
+        "6.5",
+        "g",
+        "100",
+        "g",
+        6.5
+       ]
+      ],
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "2",
+        "g",
+        "100",
+        "g",
+        2.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "4",
+        "g",
+        "100",
+        "g",
+        4.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "3",
+        "g",
+        "100",
+        "g",
+        3.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "31cf923e-fdde-790b-e063-6294a90a60ee",
+   "date": "20261109",
+   "version": "8",
+   "labeler": "BURND LLC",
+   "makers": [],
+   "products": [
+    {
+     "name": "burnd",
+     "ndc": "85455-102",
+     "category": "OTC Monograph Drug",
+     "start": "20261109",
+     "end": null,
+     "actives": [
+      [
+       "BIS-ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE",
+       "PWZ1720CBH",
+       [
+        "3",
+        "g",
+        "100",
+        "g",
+        3.0
+       ]
+      ],
+      [
+       "ZINC OXIDE",
+       "SOI2LOH54Z",
+       [
+        "25",
+        "g",
+        "100",
+        "g",
+        25.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "5f609600-a3f5-96db-e063-6394a90ab843",
+   "date": "20261104",
+   "version": "2",
+   "labeler": "L'Oreal USA Products Inc",
+   "makers": [
+    [
+     "L'OREAL USA PRODUCTS, INC.",
+     "624244349"
+    ]
+   ],
+   "products": [
+    {
+     "name": "LA ROCHE POSAY LABORATOIRE DERMATOLOGIQUE INNOVATION ANTHELIOS UV DEFENSE INVISIBLE SUNSCREEN BROAD SPECTRUM SPF 50 ANTIOXIDANT PROTECTION PLUS",
+     "ndc": "82046-143",
+     "category": "OTC Monograph Drug",
+     "start": "20261020",
+     "end": null,
+     "actives": [
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "20",
+        "mg",
+        "1",
+        "mL",
+        2.0
+       ]
+      ],
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "110",
+        "mg",
+        "1",
+        "mL",
+        11.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "50",
+        "mg",
+        "1",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "OCTOCRYLENE",
+       "5A68WGF6WM",
+       [
+        "60",
+        "mg",
+        "1",
+        "mL",
+        6.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "5d4ee77c-7684-5e7e-e063-6294a90a4278",
+   "date": "20261014",
+   "version": "1",
+   "labeler": "Kenvue Brands LLC",
+   "makers": [],
+   "products": [
+    {
+     "name": "Aveeno Sun Protection Lightweight Face Sunscreen Broad Spectrum SPF 50",
+     "ndc": "69968-1017",
+     "category": "OTC Monograph Drug",
+     "start": "20261101",
+     "end": null,
+     "actives": [
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "50",
+        "mg",
+        "1",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "60",
+        "mg",
+        "1",
+        "mL",
+        6.0
+       ]
+      ],
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "150",
+        "mg",
+        "1",
+        "mL",
+        15.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "5a567960-b083-b17d-e063-6394a90ac6d7",
+   "date": "20260918",
+   "version": "1",
+   "labeler": "Guangdong Aimu Biological Technology Co., Ltd",
+   "makers": [
+    [
+     "Guangdong Aimu Biological Technology Co., Ltd",
+     "712647107"
+    ]
+   ],
+   "products": [
+    {
+     "name": "Juyasuyon  CONCEALER SUNSCREEN",
+     "ndc": "83566-623",
+     "category": "OTC Monograph Drug",
+     "start": "20260918",
+     "end": null,
+     "actives": [
+      [
+       "OCTINOXATE",
+       "4Y5P7MUD51",
+       [
+        "7.5",
+        "g",
+        "100",
+        "g",
+        7.5
+       ]
+      ],
+      [
+       "OCTOCRYLENE",
+       "5A68WGF6WM",
+       [
+        "5",
+        "g",
+        "100",
+        "g",
+        5.0
+       ]
+      ],
+      [
+       "TITANIUM DIOXIDE",
+       "15FIX9V2JP",
+       [
+        "5",
+        "g",
+        "100",
+        "g",
+        5.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "4",
+        "g",
+        "100",
+        "g",
+        4.0
+       ]
+      ],
+      [
+       "BIS-ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE",
+       "PWZ1720CBH",
+       [
+        "1",
+        "g",
+        "100",
+        "g",
+        1.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "5739c5b9-00d8-75a8-e063-6394a90aa8c7",
+   "date": "20260901",
+   "version": "1",
+   "labeler": "Grace and Fire USA",
+   "makers": [],
+   "products": [
+    {
+     "name": "ULTRA VIOLETTE Fave Screen Broad Spectrum SPF 50",
+     "ndc": "84803-117",
+     "category": "OTC Monograph Drug",
+     "start": "20260901",
+     "end": null,
+     "actives": [
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "0.3",
+        "g",
+        "10",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "0.5",
+        "g",
+        "10",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "0.5",
+        "g",
+        "10",
+        "mL",
+        5.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "5a0b4bd2-f6ad-35dc-e063-6294a90a8a66",
+   "date": "20260827",
+   "version": "1",
+   "labeler": "Guangzhou Meixi Biotechnology Co., Ltd.",
+   "makers": [
+    [
+     "Guangzhou Meixi Biotechnology Co., Ltd.",
+     "625724571"
+    ]
+   ],
+   "products": [
+    {
+     "name": "MZANK SUNSCREEN DAILY ULTIMATE PROTECTION SPF50",
+     "ndc": "84167-828",
+     "category": "OTC Monograph Drug",
+     "start": "20260828",
+     "end": null,
+     "actives": [
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "0.015",
+        "g",
+        "1",
+        "1",
+        1.5
+       ]
+      ],
+      [
+       "ENSULIZOLE",
+       "9YQ9DI1W42",
+       [
+        "0.02",
+        "g",
+        "1",
+        "1",
+        2.0
+       ]
+      ],
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "0.017",
+        "g",
+        "1",
+        "1",
+        1.7
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "0.01",
+        "g",
+        "1",
+        "1",
+        1.0
+       ]
+      ],
+      [
+       "OCTOCRYLENE",
+       "5A68WGF6WM",
+       [
+        "0.08",
+        "g",
+        "1",
+        "1",
+        8.0
+       ]
+      ],
+      [
+       "TITANIUM DIOXIDE",
+       "15FIX9V2JP",
+       [
+        "0.008",
+        "g",
+        "1",
+        "1",
+        0.8
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "598cfe9e-6ebe-ad18-e063-6294a90ace22",
+   "date": "20260825",
+   "version": "1",
+   "labeler": "Guangdong Aimu Biological Technology Co., Ltd",
+   "makers": [
+    [
+     "Guangdong Aimu Biological Technology Co., Ltd",
+     "712647107"
+    ]
+   ],
+   "products": [
+    {
+     "name": "Juyasuyon Sport Ultra Sunscreen Cream",
+     "ndc": "83566-621",
+     "category": "OTC Monograph Drug",
+     "start": "20260825",
+     "end": null,
+     "actives": [
+      [
+       "OCTOCRYLENE",
+       "5A68WGF6WM",
+       [
+        "7.5",
+        "g",
+        "100",
+        "mL",
+        7.5
+       ]
+      ],
+      [
+       "OXYBENZONE",
+       "95OOS7VE0Y",
+       [
+        "3.5",
+        "g",
+        "100",
+        "mL",
+        3.5
+       ]
+      ],
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "2.5",
+        "g",
+        "100",
+        "mL",
+        2.5
+       ]
+      ],
+      [
+       "BIS-ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE",
+       "PWZ1720CBH",
+       [
+        "1",
+        "g",
+        "100",
+        "mL",
+        1.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "58d3d390-8b88-a6fe-e063-6394a90a9bf8",
+   "date": "20260812",
+   "version": "1",
+   "labeler": "Kenvue Brands LLC",
+   "makers": [],
+   "products": [
+    {
+     "name": "Neutrogena Ultra Sheer Daily Face Sunscreen Broad Spectrum SPF 70",
+     "ndc": "69968-1013",
+     "category": "OTC Monograph Drug",
+     "start": "20260813",
+     "end": null,
+     "actives": [
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "60",
+        "mg",
+        "1",
+        "mL",
+        6.0
+       ]
+      ],
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "150",
+        "mg",
+        "1",
+        "mL",
+        15.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "50",
+        "mg",
+        "1",
+        "mL",
+        5.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "58d7a3e3-b7df-43ce-e063-6294a90a729c",
+   "date": "20260812",
+   "version": "1",
+   "labeler": "Kenvue Brands LLC",
+   "makers": [],
+   "products": [
+    {
+     "name": "Neutrogena Clear Face Sunscreen Acne Prone Skin Broad Spectrum SPF 60",
+     "ndc": "69968-1015",
+     "category": "OTC Monograph Drug",
+     "start": "20260813",
+     "end": null,
+     "actives": [
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "60",
+        "mg",
+        "1",
+        "mL",
+        6.0
+       ]
+      ],
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "150",
+        "mg",
+        "1",
+        "mL",
+        15.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "50",
+        "mg",
+        "1",
+        "mL",
+        5.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "56ad0dce-410e-9d78-e063-6294a90a1c3e",
+   "date": "20260809",
+   "version": "1",
+   "labeler": "Grace and Fire USA Inc.",
+   "makers": [],
+   "products": [
+    {
+     "name": "ULTRA VIOLETTE Unblock Screen SPF 50 Sunscreen",
+     "ndc": "84803-116",
+     "category": "OTC Monograph Drug",
+     "start": "20260809",
+     "end": null,
+     "actives": [
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "0.3",
+        "g",
+        "10",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "OCTOCRYLENE",
+       "5A68WGF6WM",
+       [
+        "0.6",
+        "g",
+        "10",
+        "mL",
+        6.0
+       ]
+      ],
+      [
+       "ZINC OXIDE",
+       "SOI2LOH54Z",
+       [
+        "1",
+        "g",
+        "10",
+        "mL",
+        10.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "552a36ed-7a66-4048-e063-6394a90a09bc",
+   "date": "20260808",
+   "version": "2",
+   "labeler": "Guangzhou Yapheon Health Industry Co., Ltd.",
+   "makers": [],
+   "products": [
+    {
+     "name": "ORLASKIN SPF50 Antioxidant SoothingComplex Sunscreen",
+     "ndc": "87582-003",
+     "category": "OTC Monograph Drug",
+     "start": "20260626",
+     "end": null,
+     "actives": [
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "5",
+        "g",
+        "100",
+        "g",
+        5.0
+       ]
+      ],
+      [
+       "ZINC OXIDE",
+       "SOI2LOH54Z",
+       [
+        "2",
+        "g",
+        "100",
+        "g",
+        2.0
+       ]
+      ],
+      [
+       "ETHYLHEXYL SALICYLATE",
+       "4X49Y0596W",
+       [
+        "4",
+        "g",
+        "100",
+        "g",
+        4.0
+       ]
+      ],
+      [
+       "ETHYLHEXYL METHOXYCINNAMATE",
+       "4Y5P7MUD51",
+       [
+        "5",
+        "g",
+        "100",
+        "g",
+        5.0
+       ]
+      ],
+      [
+       "BIS-ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE",
+       "PWZ1720CBH",
+       [
+        "2",
+        "g",
+        "100",
+        "g",
+        2.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "4e696d29-fbbb-4999-e063-6394a90a26a4",
+   "date": "20260401",
+   "version": "1",
+   "labeler": "BY KIN AESTHETICS LLC",
+   "makers": [],
+   "products": [
+    {
+     "name": "Beauty Body Factorie Body Shield SPF",
+     "ndc": "87565-0006",
+     "category": "unapproved drug other",
+     "start": "20250904",
+     "end": null,
+     "actives": [
+      [
+       "METHYLENE BIS-BENZOTRIAZOLYL TETRAMETHYLBUTYLPHENOL",
+       "8NT850T0YS",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "BIS-ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE",
+       "PWZ1720CBH",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "ETHYLHEXYL TRIAZONE",
+       "XQN8R9SAK4",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "BUTYLOCTYL SALICYLATE",
+       "2EH13UN8D3",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE",
+       "ANQ870JD20",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "38ea04f6-ebb7-46b3-a157-7ce1271deb1f",
+   "date": "20260107",
+   "version": "7",
+   "labeler": "L'Oreal USA Products Inc",
+   "makers": [
+    [
+     "Cosmetic Essence, LLC",
+     "032565959"
+    ]
+   ],
+   "products": [
+    {
+     "name": "Kiehls Activated Sun Protector Sunscreen SPF 30 For Face and Body For All Skin Types",
+     "ndc": "49967-309",
+     "category": "export only",
+     "start": "20140101",
+     "end": null,
+     "actives": [
+      [
+       "ETHYLHEXYL TRIAZONE",
+       "XQN8R9SAK4",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "DROMETRIZOLE TRISILOXANE",
+       "HC22845I1X",
+       [
+        "50",
+        "mg",
+        "1",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "100",
+        "mg",
+        "1",
+        "mL",
+        10.0
+       ]
+      ],
+      [
+       "ECAMSULE",
+       "M94R1PM439",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "50",
+        "mg",
+        "1",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "40",
+        "mg",
+        "1",
+        "mL",
+        4.0
+       ]
+      ],
+      [
+       "DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE",
+       "ANQ870JD20",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "3c374e58-e897-495a-b005-0231391c5e94",
+   "date": "20260107",
+   "version": "14",
+   "labeler": "L'Oreal USA Products, Inc.",
+   "makers": [
+    [
+     "L'OREAL USA, INC.",
+     "185931458"
+    ]
+   ],
+   "products": [
+    {
+     "name": "KIEHLS DERMATOLOGIST SOLUTIONS ULTRA LIGHT DAILY UV DEFENSE SUNSCREEN SPF 50 HIGH PROTECTION ANTI-POLLUTION LIGHTWEIGHT FORMULA FOR ALL SKIN TYPES",
+     "ndc": "49967-449",
+     "category": "export only",
+     "start": "20171201",
+     "end": null,
+     "actives": [
+      [
+       "DROMETRIZOLE TRISILOXANE",
+       "HC22845I1X",
+       [
+        "40",
+        "mg",
+        "1",
+        "mL",
+        4.0
+       ]
+      ],
+      [
+       "TITANIUM DIOXIDE",
+       "15FIX9V2JP",
+       [
+        "40",
+        "mg",
+        "1",
+        "mL",
+        4.0
+       ]
+      ],
+      [
+       "ECAMSULE",
+       "M94R1PM439",
+       [
+        "120",
+        "mg",
+        "1",
+        "mL",
+        12.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "5",
+        "mg",
+        "1",
+        "mL",
+        0.5
+       ]
+      ],
+      [
+       "DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE",
+       "ANQ870JD20",
+       [
+        "5",
+        "mg",
+        "1",
+        "mL",
+        0.5
+       ]
+      ],
+      [
+       "OCTINOXATE",
+       "4Y5P7MUD51",
+       [
+        "67.5",
+        "mg",
+        "1",
+        "mL",
+        6.75
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "3db5cba4-fc32-4841-8d7a-27c36f6b6d90",
+   "date": "20260107",
+   "version": "3",
+   "labeler": "L'OREAL USA PRODUCTS INC",
+   "makers": [
+    [
+     "Dimensional Merchandising Inc.",
+     "076693183"
+    ]
+   ],
+   "products": [
+    {
+     "name": "Garnier Ombrelle Ultra Light Advanced 60 Face Sunscreen",
+     "ndc": "49967-046",
+     "category": "export only",
+     "start": "20230101",
+     "end": null,
+     "actives": [
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "DROMETRIZOLE TRISILOXANE",
+       "HC22845I1X",
+       [
+        "70",
+        "mg",
+        "1",
+        "mL",
+        7.0
+       ]
+      ],
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "20",
+        "mg",
+        "1",
+        "mL",
+        2.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "50",
+        "mg",
+        "1",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "OCTOCRYLENE",
+       "5A68WGF6WM",
+       [
+        "50",
+        "mg",
+        "1",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "50",
+        "mg",
+        "1",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "ENSULIZOLE",
+       "9YQ9DI1W42",
+       [
+        "5",
+        "mg",
+        "1",
+        "mL",
+        0.5
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "bca823db-dbf9-4aef-b88a-33ed1daece73",
+   "date": "20260107",
+   "version": "3",
+   "labeler": "L'OREAL USA PRODUCTS INC",
+   "makers": [
+    [
+     "L'OREAL USA, INC",
+     "624244349"
+    ]
+   ],
+   "products": [
+    {
+     "name": "Garnier Ombrelle Daily UV 60 Antidry Moisturizer Sunscreen",
+     "ndc": "49967-042",
+     "category": "export only",
+     "start": "20230101",
+     "end": null,
+     "actives": [
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "DROMETRIZOLE TRISILOXANE",
+       "HC22845I1X",
+       [
+        "70",
+        "mg",
+        "1",
+        "mL",
+        7.0
+       ]
+      ],
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "20",
+        "mg",
+        "1",
+        "mL",
+        2.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "50",
+        "mg",
+        "1",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "OCTOCRYLENE",
+       "5A68WGF6WM",
+       [
+        "50",
+        "mg",
+        "1",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "50",
+        "mg",
+        "1",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "ENSULIZOLE",
+       "9YQ9DI1W42",
+       [
+        "5",
+        "mg",
+        "1",
+        "mL",
+        0.5
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "cb0944e9-072d-4ef7-8b12-de3da6cf96be",
+   "date": "20260107",
+   "version": "7",
+   "labeler": "L'Oreal USA Products Inc",
+   "makers": [
+    [
+     "Cosmetic Essence, LLC",
+     "032565959"
+    ]
+   ],
+   "products": [
+    {
+     "name": "Kiehls Activated Sun Protector Sunscreen SPF 50 For Face and Body For All Skin Types",
+     "ndc": "49967-123",
+     "category": "export only",
+     "start": "20140101",
+     "end": null,
+     "actives": [
+      [
+       "ETHYLHEXYL TRIAZONE",
+       "XQN8R9SAK4",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "DROMETRIZOLE TRISILOXANE",
+       "HC22845I1X",
+       [
+        "50",
+        "mg",
+        "1",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "100",
+        "mg",
+        "1",
+        "mL",
+        10.0
+       ]
+      ],
+      [
+       "ECAMSULE",
+       "M94R1PM439",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "50",
+        "mg",
+        "1",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "40",
+        "mg",
+        "1",
+        "mL",
+        4.0
+       ]
+      ],
+      [
+       "DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE",
+       "ANQ870JD20",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "f1c13d09-68f8-4443-9932-c1632136ceff",
+   "date": "20260107",
+   "version": "2",
+   "labeler": "L'Oreal USA Products Inc",
+   "makers": [
+    [
+     "L'OREAL USA PRODUCTS, INC",
+     "624244349"
+    ]
+   ],
+   "products": [
+    {
+     "name": "Garnier Ombrelle Ultra Light Advanced Broad Spectrum SPF 60 Sunscreen",
+     "ndc": "49967-649",
+     "category": "export only",
+     "start": "20230201",
+     "end": null,
+     "actives": [
+      [
+       "DROMETRIZOLE TRISILOXANE",
+       "HC22845I1X",
+       [
+        "70",
+        "mg",
+        "1",
+        "mL",
+        7.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "50",
+        "mg",
+        "1",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "50",
+        "mg",
+        "1",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "OCTOCRYLENE",
+       "5A68WGF6WM",
+       [
+        "50",
+        "mg",
+        "1",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "20",
+        "mg",
+        "1",
+        "mL",
+        2.0
+       ]
+      ],
+      [
+       "ENSULIZOLE",
+       "9YQ9DI1W42",
+       [
+        "5",
+        "mg",
+        "1",
+        "mL",
+        0.5
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "fc89f98e-2b9f-4abd-84ce-2200e906db03",
+   "date": "20260107",
+   "version": "5",
+   "labeler": "L'Oreal USA Products Inc",
+   "makers": [
+    [
+     "L'OREAL USA, INC.",
+     "185931458"
+    ]
+   ],
+   "products": [
+    {
+     "name": "Kiehls Ultra Light Daily UV Defense CC SPF 50 Anti Pollution",
+     "ndc": "49967-161",
+     "category": "export only",
+     "start": "20170102",
+     "end": null,
+     "actives": [
+      [
+       "DROMETRIZOLE TRISILOXANE",
+       "HC22845I1X",
+       [
+        "40",
+        "mg",
+        "1",
+        "mL",
+        4.0
+       ]
+      ],
+      [
+       "ECAMSULE",
+       "M94R1PM439",
+       [
+        "120",
+        "mg",
+        "1",
+        "mL",
+        12.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "5",
+        "mg",
+        "1",
+        "mL",
+        0.5
+       ]
+      ],
+      [
+       "TITANIUM DIOXIDE",
+       "15FIX9V2JP",
+       [
+        "40",
+        "mg",
+        "1",
+        "mL",
+        4.0
+       ]
+      ],
+      [
+       "OCTINOXATE",
+       "4Y5P7MUD51",
+       [
+        "67.5",
+        "mg",
+        "1",
+        "mL",
+        6.75
+       ]
+      ],
+      [
+       "DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE",
+       "ANQ870JD20",
+       [
+        "5",
+        "mg",
+        "1",
+        "mL",
+        0.5
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "3dfe5db3-6a5b-24cd-e063-6394a90aa744",
+   "date": "20251018",
+   "version": "2",
+   "labeler": "KRX RESOURCES SDN. BHD.",
+   "makers": [
+    [
+     "KRX RESOURCES SDN. BHD.",
+     "813058498"
+    ]
+   ],
+   "products": [
+    {
+     "name": "Beauty Body Factorie Body Shield SPF",
+     "ndc": "84755-0006",
+     "category": "unapproved drug other",
+     "start": "20250904",
+     "end": null,
+     "actives": [
+      [
+       "METHYLENE BIS-BENZOTRIAZOLYL TETRAMETHYLBUTYLPHENOL",
+       "8NT850T0YS",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "BIS-ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE",
+       "PWZ1720CBH",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "ETHYLHEXYL TRIAZONE",
+       "XQN8R9SAK4",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "BUTYLOCTYL SALICYLATE",
+       "2EH13UN8D3",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE",
+       "ANQ870JD20",
+       [
+        "30",
+        "mg",
+        "1",
+        "mL",
+        3.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "39f28d7d-7b22-16b5-e063-6394a90abc16",
+   "date": "20250715",
+   "version": "1",
+   "labeler": "Guangzhou Yueyou Biological Technology Co., Ltd.",
+   "makers": [
+    [
+     "Guangzhou Yueyou Biological Technology Co., Ltd.",
+     "455948339"
+    ]
+   ],
+   "products": [
+    {
+     "name": "Centella Sunscreen SPF 50",
+     "ndc": "85473-442",
+     "category": "OTC Monograph Drug",
+     "start": "20250601",
+     "end": null,
+     "actives": [
+      [
+       "DROMETRIZOLE TRISILOXANE",
+       "HC22845I1X",
+       [
+        "0.75",
+        "g",
+        "50",
+        "g",
+        1.5
+       ]
+      ],
+      [
+       "METHYLENE BIS-BENZOTRIAZOLYL TETRAMETHYLBUTYLPHENOL",
+       "8NT850T0YS",
+       [
+        "1.5",
+        "g",
+        "50",
+        "g",
+        3.0
+       ]
+      ],
+      [
+       "BIS-ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE",
+       "PWZ1720CBH",
+       [
+        "1.5",
+        "g",
+        "50",
+        "g",
+        3.0
+       ]
+      ],
+      [
+       "DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE",
+       "ANQ870JD20",
+       [
+        "1",
+        "g",
+        "50",
+        "g",
+        2.0
+       ]
+      ],
+      [
+       "ETHYLHEXYL TRIAZONE",
+       "XQN8R9SAK4",
+       [
+        "1.75",
+        "g",
+        "50",
+        "g",
+        3.5
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "2be1dfce-1881-aab3-e063-6394a90ac464",
+   "date": "20250117",
+   "version": "1",
+   "labeler": "SHANTOU QIWEI INDUSTRY CO.,LTD",
+   "makers": [
+    [
+     "SHANTOU QIWEI INDUSTRY CO.,LTD",
+     "546446394"
+    ]
+   ],
+   "products": [
+    {
+     "name": "MENOW SUNSCREEN",
+     "ndc": "85138-101",
+     "category": "unapproved drug other",
+     "start": "20250117",
+     "end": null,
+     "actives": [
+      [
+       "BIS-ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE",
+       "PWZ1720CBH",
+       [
+        "0.772",
+        "g",
+        "100",
+        "g",
+        0.772
+       ]
+      ],
+      [
+       "ZINC OXIDE",
+       "SOI2LOH54Z",
+       [
+        "11.89646",
+        "g",
+        "100",
+        "g",
+        11.896
+       ]
+      ],
+      [
+       "ETHYLHEXYL METHOXYCINNAMATE",
+       "4Y5P7MUD51",
+       [
+        "5.83874",
+        "g",
+        "100",
+        "g",
+        5.839
+       ]
+      ],
+      [
+       "TITANIUM DIOXIDE",
+       "15FIX9V2JP",
+       [
+        "8.02712",
+        "g",
+        "100",
+        "g",
+        8.027
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "2ab49052-085f-024e-e063-6394a90a81b8",
+   "date": "20250102",
+   "version": "1",
+   "labeler": "NATURECELL CO., LTD.",
+   "makers": [
+    [
+     "Cosmax, Inc.",
+     "689049693"
+    ]
+   ],
+   "products": [
+    {
+     "name": "Dr.Jucre Rebirth Sun Protection",
+     "ndc": "83071-150",
+     "category": "unapproved drug other",
+     "start": "20241130",
+     "end": null,
+     "actives": [
+      [
+       "OCTINOXATE",
+       "4Y5P7MUD51",
+       [
+        "7.3",
+        "g",
+        "100",
+        "mL",
+        7.3
+       ]
+      ],
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "6",
+        "g",
+        "100",
+        "mL",
+        6.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "4.5",
+        "g",
+        "100",
+        "mL",
+        4.5
+       ]
+      ],
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "4",
+        "g",
+        "100",
+        "mL",
+        4.0
+       ]
+      ],
+      [
+       "ENSULIZOLE",
+       "9YQ9DI1W42",
+       [
+        "3.5",
+        "g",
+        "100",
+        "mL",
+        3.5
+       ]
+      ],
+      [
+       "OCTOCRYLENE",
+       "5A68WGF6WM",
+       [
+        "2",
+        "g",
+        "100",
+        "mL",
+        2.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "1.5",
+        "g",
+        "100",
+        "mL",
+        1.5
+       ]
+      ],
+      [
+       "NIACINAMIDE",
+       "25X51I8RD4",
+       [
+        "2",
+        "g",
+        "100",
+        "mL",
+        2.0
+       ]
+      ],
+      [
+       "ADENOSINE",
+       "K72T3FS567",
+       [
+        "0.04",
+        "g",
+        "100",
+        "mL",
+        0.04
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "2dc19f13-1dad-470e-8267-3c72267f3156",
+   "date": "20240702",
+   "version": "2",
+   "labeler": "LIFE WITH CORPORATION Inc.",
+   "makers": [
+    [
+     "Kolmar Korea Co., Ltd",
+     "963271745"
+    ]
+   ],
+   "products": [
+    {
+     "name": "P.CALM Water Barrier Suncream",
+     "ndc": "83735-001",
+     "category": "unapproved drug other",
+     "start": "20231017",
+     "end": null,
+     "actives": [
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "5",
+        "mg",
+        "1",
+        "mL",
+        0.5
+       ]
+      ],
+      [
+       "ETHYLHEXYL TRIAZONE",
+       "XQN8R9SAK4",
+       [
+        "27",
+        "mg",
+        "1",
+        "mL",
+        2.7
+       ]
+      ],
+      [
+       "ECAMSULE",
+       "M94R1PM439",
+       [
+        "26.4",
+        "mg",
+        "1",
+        "mL",
+        2.64
+       ]
+      ],
+      [
+       "POLYSILICONE-15",
+       "F8DRP5BB29",
+       [
+        "10",
+        "mg",
+        "1",
+        "mL",
+        1.0
+       ]
+      ],
+      [
+       "DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE",
+       "ANQ870JD20",
+       [
+        "10",
+        "mg",
+        "1",
+        "mL",
+        1.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "18283e82-0f2d-1d9b-e063-6294a90a0615",
+   "date": "20240511",
+   "version": "1",
+   "labeler": "Foshan Xinhai Jiayu Import and Export Trade Co., Ltd",
+   "makers": [
+    [
+     "Foshan Xinhai Jiayu Import and Export Trade Co., Ltd",
+     "412478748"
+    ]
+   ],
+   "products": [
+    {
+     "name": "CraTiv Sunscreen",
+     "ndc": "84301-001",
+     "category": "OTC Monograph Drug",
+     "start": "20240511",
+     "end": null,
+     "actives": [
+      [
+       "OCTOCRYLENE",
+       "5A68WGF6WM",
+       [
+        "2.9",
+        "g",
+        "100",
+        "mL",
+        2.9
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "2",
+        "g",
+        "100",
+        "mL",
+        2.0
+       ]
+      ],
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "1",
+        "g",
+        "100",
+        "mL",
+        1.0
+       ]
+      ],
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "6",
+        "g",
+        "100",
+        "mL",
+        6.0
+       ]
+      ],
+      [
+       "TITANIUM DIOXIDE",
+       "15FIX9V2JP",
+       [
+        "4.5",
+        "g",
+        "100",
+        "mL",
+        4.5
+       ]
+      ],
+      [
+       "OCTINOXATE",
+       "4Y5P7MUD51",
+       [
+        "10",
+        "g",
+        "100",
+        "mL",
+        10.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "4.5",
+        "g",
+        "100",
+        "mL",
+        4.5
+       ]
+      ],
+      [
+       "ENZACAMENE",
+       "8I3XWY40L9",
+       [
+        "0.5",
+        "g",
+        "100",
+        "mL",
+        0.5
+       ]
+      ],
+      [
+       "DIMETHICONE",
+       "92RU3N3Y1O",
+       [
+        "1",
+        "g",
+        "100",
+        "mL",
+        1.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "e99d92c4-8768-9c0a-e053-2a95a90a609e",
+   "date": "20230905",
+   "version": "2",
+   "labeler": "ANUBIS COSMETICS SL",
+   "makers": [
+    [
+     "ANUBIS COSMETICS SL",
+     "468680293"
+    ]
+   ],
+   "products": [
+    {
+     "name": "AnubisMed",
+     "ndc": "83021-551",
+     "category": "OTC monograph final",
+     "start": "20221015",
+     "end": "20270429",
+     "actives": [
+      [
+       "CARBOMER HOMOPOLYMER, UNSPECIFIED TYPE",
+       "0A5MM307FC",
+       [
+        "0.025",
+        "g",
+        "50",
+        "mL",
+        0.05
+       ]
+      ],
+      [
+       "GLYCERIN",
+       "PDC6A3C0OX",
+       [
+        "0.005",
+        "g",
+        "50",
+        "mL",
+        0.01
+       ]
+      ],
+      [
+       "LINOLENIC ACID",
+       "0RBV727H71",
+       [
+        "0.00275",
+        "g",
+        "50",
+        "mL",
+        0.005
+       ]
+      ],
+      [
+       "TROMETHAMINE",
+       "023C2WHX2V",
+       [
+        "0.22",
+        "g",
+        "50",
+        "mL",
+        0.44
+       ]
+      ],
+      [
+       "OCTOCRYLENE",
+       "5A68WGF6WM",
+       [
+        "1.8",
+        "g",
+        "50",
+        "mL",
+        3.6
+       ]
+      ],
+      [
+       "BUTYLATED HYDROXYTOLUENE",
+       "1P9D0Z171K",
+       [
+        "0.0018",
+        "g",
+        "50",
+        "mL",
+        0.004
+       ]
+      ],
+      [
+       "PROPYLENE GLYCOL",
+       "6DC9Q167V3",
+       [
+        "2.5",
+        "g",
+        "50",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "WATER",
+       "059QF0KO0R",
+       [
+        "27.55",
+        "mL",
+        "50",
+        "mL",
+        55.1
+       ]
+      ],
+      [
+       "FRAGRANCE 13576",
+       "5EM498GW35",
+       [
+        "0.3",
+        "g",
+        "50",
+        "mL",
+        0.6
+       ]
+      ],
+      [
+       "CARBOMER COPOLYMER TYPE A (ALLYL PENTAERYTHRITOL CROSSLINKED)",
+       "71DD5V995L",
+       [
+        "0.075",
+        "g",
+        "50",
+        "mL",
+        0.15
+       ]
+      ],
+      [
+       ".ALPHA.-TOCOPHEROL",
+       "H4N855PNZ1",
+       [
+        "0.006",
+        "g",
+        "50",
+        "mL",
+        0.012
+       ]
+      ],
+      [
+       "POLY(METHYL METHACRYLATE; 450000 MW)",
+       "Z47NNT4J11",
+       [
+        "2.1",
+        "g",
+        "50",
+        "mL",
+        4.2
+       ]
+      ],
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "1.8",
+        "g",
+        "50",
+        "mL",
+        3.6
+       ]
+      ],
+      [
+       "TITANIUM DIOXIDE",
+       "15FIX9V2JP",
+       [
+        "0.425",
+        "g",
+        "50",
+        "mL",
+        0.85
+       ]
+      ],
+      [
+       "PHENOXYETHANOL",
+       "HIE492ZZ3T",
+       [
+        "0.35",
+        "g",
+        "50",
+        "mL",
+        0.7
+       ]
+      ],
+      [
+       "POLYETHYLENE GLYCOL 400",
+       "B697894SGQ",
+       [
+        "0.14225",
+        "g",
+        "50",
+        "mL",
+        0.284
+       ]
+      ],
+      [
+       "LINOLEIC ACID",
+       "9KJL21T0QJ",
+       [
+        "0.49725",
+        "g",
+        "50",
+        "mL",
+        0.995
+       ]
+      ],
+      [
+       "SILICON DIOXIDE",
+       "ETJ7Z6XBU4",
+       [
+        "0.575",
+        "g",
+        "50",
+        "mL",
+        1.15
+       ]
+      ],
+      [
+       "ANHYDROUS CITRIC ACID",
+       "XF417D3PSL",
+       [
+        "0.00025",
+        "g",
+        "50",
+        "mL",
+        0.001
+       ]
+      ],
+      [
+       "ASCORBYL PALMITATE",
+       "QN83US2B0N",
+       [
+        "0.00125",
+        "g",
+        "50",
+        "mL",
+        0.003
+       ]
+      ],
+      [
+       "ASCORBIC ACID",
+       "PQ6CK8PD0R",
+       [
+        "0.00025",
+        "g",
+        "50",
+        "mL",
+        0.001
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "1.8",
+        "g",
+        "50",
+        "mL",
+        3.6
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "1.45",
+        "g",
+        "50",
+        "mL",
+        2.9
+       ]
+      ],
+      [
+       "DIMETHICONE",
+       "92RU3N3Y1O",
+       [
+        "1.25",
+        "g",
+        "50",
+        "mL",
+        2.5
+       ]
+      ],
+      [
+       "OCTINOXATE",
+       "4Y5P7MUD51",
+       [
+        "3.5982",
+        "g",
+        "50",
+        "mL",
+        7.196
+       ]
+      ],
+      [
+       "BUTYLENE GLYCOL",
+       "3XUS85K0RA",
+       [
+        "2.5",
+        "g",
+        "50",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "C20-22 ALCOHOLS",
+       "O4M0347C6A",
+       [
+        "0.3375",
+        "g",
+        "50",
+        "mL",
+        0.675
+       ]
+      ],
+      [
+       "CHLORPHENESIN",
+       "I670DAL4SZ",
+       [
+        "0.1",
+        "g",
+        "50",
+        "mL",
+        0.2
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "ec83846f-11c0-8f59-e053-2995a90ab9d2",
+   "date": "20230901",
+   "version": "2",
+   "labeler": "ANUBIS COSMETICS SL",
+   "makers": [
+    [
+     "ANUBIS COSMETICS SL",
+     "468680293"
+    ]
+   ],
+   "products": [
+    {
+     "name": "Anubis Barcelona Protective Line",
+     "ndc": "83021-686",
+     "category": "OTC monograph final",
+     "start": "20221102",
+     "end": "20280309",
+     "actives": [
+      [
+       "OCTINOXATE",
+       "4Y5P7MUD51",
+       [
+        "3.5982",
+        "g",
+        "50",
+        "mL",
+        7.196
+       ]
+      ],
+      [
+       "TITANIUM DIOXIDE",
+       "15FIX9V2JP",
+       [
+        "0.425",
+        "g",
+        "50",
+        "mL",
+        0.85
+       ]
+      ],
+      [
+       "CHLORPHENESIN",
+       "I670DAL4SZ",
+       [
+        "0.1",
+        "g",
+        "50",
+        "mL",
+        0.2
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "1.8",
+        "g",
+        "50",
+        "mL",
+        3.6
+       ]
+      ],
+      [
+       "BUTYLENE GLYCOL",
+       "3XUS85K0RA",
+       [
+        "2.5",
+        "g",
+        "50",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "PROPYLENE GLYCOL",
+       "6DC9Q167V3",
+       [
+        "2.5",
+        "g",
+        "50",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "POLY(METHYL METHACRYLATE; 450000 MW)",
+       "Z47NNT4J11",
+       [
+        "2.1",
+        "g",
+        "50",
+        "mL",
+        4.2
+       ]
+      ],
+      [
+       "WATER",
+       "059QF0KO0R",
+       [
+        "27.55",
+        "mL",
+        "50",
+        "mL",
+        55.1
+       ]
+      ],
+      [
+       "SILICON DIOXIDE",
+       "ETJ7Z6XBU4",
+       [
+        "0.575",
+        "g",
+        "50",
+        "mL",
+        1.15
+       ]
+      ],
+      [
+       "BUTYLATED HYDROXYTOLUENE",
+       "1P9D0Z171K",
+       [
+        "0.0018",
+        "g",
+        "50",
+        "mL",
+        0.004
+       ]
+      ],
+      [
+       "DIMETHICONE",
+       "92RU3N3Y1O",
+       [
+        "1.25",
+        "g",
+        "50",
+        "mL",
+        2.5
+       ]
+      ],
+      [
+       "CARBOMER HOMOPOLYMER, UNSPECIFIED TYPE",
+       "0A5MM307FC",
+       [
+        "0.025",
+        "g",
+        "50",
+        "mL",
+        0.05
+       ]
+      ],
+      [
+       "C20-22 ALCOHOLS",
+       "O4M0347C6A",
+       [
+        "0.3375",
+        "g",
+        "50",
+        "mL",
+        0.675
+       ]
+      ],
+      [
+       "FRAGRANCE 13576",
+       "5EM498GW35",
+       [
+        "0.3",
+        "g",
+        "50",
+        "mL",
+        0.6
+       ]
+      ],
+      [
+       "CARBOMER COPOLYMER TYPE A (ALLYL PENTAERYTHRITOL CROSSLINKED)",
+       "71DD5V995L",
+       [
+        "0.075",
+        "g",
+        "50",
+        "mL",
+        0.15
+       ]
+      ],
+      [
+       "TROMETHAMINE",
+       "023C2WHX2V",
+       [
+        "0.22",
+        "g",
+        "50",
+        "mL",
+        0.44
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "1.45",
+        "g",
+        "50",
+        "mL",
+        2.9
+       ]
+      ],
+      [
+       "POLYETHYLENE GLYCOL 400",
+       "B697894SGQ",
+       [
+        "0.14225",
+        "g",
+        "50",
+        "mL",
+        0.284
+       ]
+      ],
+      [
+       "ASCORBYL PALMITATE",
+       "QN83US2B0N",
+       [
+        "0.00125",
+        "g",
+        "50",
+        "mL",
+        0.003
+       ]
+      ],
+      [
+       "PHENOXYETHANOL",
+       "HIE492ZZ3T",
+       [
+        "0.35",
+        "g",
+        "50",
+        "mL",
+        0.7
+       ]
+      ],
+      [
+       "OCTOCRYLENE",
+       "5A68WGF6WM",
+       [
+        "1.8",
+        "g",
+        "50",
+        "mL",
+        3.6
+       ]
+      ],
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "1.8",
+        "g",
+        "50",
+        "mL",
+        3.6
+       ]
+      ],
+      [
+       "LINOLENIC ACID",
+       "0RBV727H71",
+       [
+        "0.00275",
+        "g",
+        "50",
+        "mL",
+        0.005
+       ]
+      ],
+      [
+       "ASCORBIC ACID",
+       "PQ6CK8PD0R",
+       [
+        "0.00025",
+        "g",
+        "50",
+        "mL",
+        0.001
+       ]
+      ],
+      [
+       "TOCOPHEROL",
+       "R0ZB2556P8",
+       [
+        "0.006",
+        "g",
+        "50",
+        "mL",
+        0.012
+       ]
+      ],
+      [
+       "LINOLEIC ACID",
+       "9KJL21T0QJ",
+       [
+        "0.49725",
+        "g",
+        "50",
+        "mL",
+        0.995
+       ]
+      ],
+      [
+       "GLYCERIN",
+       "PDC6A3C0OX",
+       [
+        "0.005",
+        "g",
+        "50",
+        "mL",
+        0.01
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "2bdb15b8-59d4-4523-bafb-82b81f2771d9",
+   "date": "20221108",
+   "version": "1",
+   "labeler": "NATURECELL CO., LTD.",
+   "makers": [
+    [
+     "Cosmax, Inc.",
+     "689049693"
+    ]
+   ],
+   "products": [
+    {
+     "name": "Dr.Jucre Rebirth White Sun Protection",
+     "ndc": "83071-060",
+     "category": "unapproved drug other",
+     "start": "20221001",
+     "end": null,
+     "actives": [
+      [
+       "OCTINOXATE",
+       "4Y5P7MUD51",
+       [
+        "7.30",
+        "g",
+        "100",
+        "mL",
+        7.3
+       ]
+      ],
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "6.00",
+        "g",
+        "100",
+        "mL",
+        6.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "4.50",
+        "g",
+        "100",
+        "mL",
+        4.5
+       ]
+      ],
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "4.00",
+        "g",
+        "100",
+        "mL",
+        4.0
+       ]
+      ],
+      [
+       "ENSULIZOLE",
+       "9YQ9DI1W42",
+       [
+        "3.50",
+        "g",
+        "100",
+        "mL",
+        3.5
+       ]
+      ],
+      [
+       "OCTOCRYLENE",
+       "5A68WGF6WM",
+       [
+        "2.00",
+        "g",
+        "100",
+        "mL",
+        2.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "1.50",
+        "g",
+        "100",
+        "mL",
+        1.5
+       ]
+      ],
+      [
+       "NIACINAMIDE",
+       "25X51I8RD4",
+       [
+        "2.00",
+        "g",
+        "100",
+        "mL",
+        2.0
+       ]
+      ],
+      [
+       "ADENOSINE",
+       "K72T3FS567",
+       [
+        "0.04",
+        "g",
+        "100",
+        "mL",
+        0.04
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "ae604fe2-8251-555e-e053-2995a90ac018",
+   "date": "20200902",
+   "version": "1",
+   "labeler": "BBHC CO., LTD",
+   "makers": [
+    [
+     "STC Nara Co., Ltd",
+     "689135085"
+    ]
+   ],
+   "products": [
+    {
+     "name": "CELGEN MILD SUN",
+     "ndc": "76731-204",
+     "category": "OTC monograph not final",
+     "start": "20200903",
+     "end": null,
+     "actives": [
+      [
+       "TITANIUM DIOXIDE",
+       "15FIX9V2JP",
+       [
+        "2.125",
+        "g",
+        "100",
+        "g",
+        2.125
+       ]
+      ],
+      [
+       "ETHYLHEXYL TRIAZONE",
+       "XQN8R9SAK4",
+       [
+        "1.5",
+        "g",
+        "100",
+        "g",
+        1.5
+       ]
+      ],
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "0.9",
+        "g",
+        "100",
+        "g",
+        0.9
+       ]
+      ],
+      [
+       "OCTINOXATE",
+       "4Y5P7MUD51",
+       [
+        "6.5",
+        "g",
+        "100",
+        "g",
+        6.5
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "4.5",
+        "g",
+        "100",
+        "g",
+        4.5
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "4",
+        "g",
+        "100",
+        "g",
+        4.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "adb00a53-eb6c-22f2-e053-2995a90af52e",
+   "date": "20200825",
+   "version": "1",
+   "labeler": "EYESOME. Co.,Ltd.",
+   "makers": [
+    [
+     "EYESOME. Co.,Ltd.",
+     "557795360"
+    ]
+   ],
+   "products": [
+    {
+     "name": "LAPOTHICELL Sunscreen",
+     "ndc": "58832-0005",
+     "category": "OTC monograph not final",
+     "start": "20200825",
+     "end": null,
+     "actives": [
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "4.5",
+        "g",
+        "50",
+        "mL",
+        9.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "2",
+        "g",
+        "50",
+        "mL",
+        4.0
+       ]
+      ],
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "1.5",
+        "g",
+        "50",
+        "mL",
+        3.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "1.75",
+        "g",
+        "50",
+        "mL",
+        3.5
+       ]
+      ],
+      [
+       "OCTOCRYLENE",
+       "5A68WGF6WM",
+       [
+        "1.75",
+        "g",
+        "50",
+        "mL",
+        3.5
+       ]
+      ],
+      [
+       "ETHYLHEXYL TRIAZONE",
+       "XQN8R9SAK4",
+       [
+        "1",
+        "g",
+        "50",
+        "mL",
+        2.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "a884a14e-5f03-e8f0-e053-2a95a90a32c9",
+   "date": "20200620",
+   "version": "1",
+   "labeler": "CODENATURE INC",
+   "makers": [
+    [
+     "Cosmax, Inc.",
+     "689049693"
+    ]
+   ],
+   "products": [
+    {
+     "name": "Codenature Viami Tone Up Shield Cream",
+     "ndc": "78625-201",
+     "category": "OTC monograph not final",
+     "start": "20200620",
+     "end": null,
+     "actives": [
+      [
+       "OCTINOXATE",
+       "4Y5P7MUD51",
+       [
+        "6800",
+        "mg",
+        "100",
+        "mL",
+        6.8
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "2500",
+        "mg",
+        "100",
+        "mL",
+        2.5
+       ]
+      ],
+      [
+       "TITANIUM DIOXIDE",
+       "15FIX9V2JP",
+       [
+        "3950",
+        "mg",
+        "100",
+        "mL",
+        3.95
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "577a5cc2-5905-7777-e053-2a91aa0a2ba1",
+   "date": "20170824",
+   "version": "2",
+   "labeler": "MSCO",
+   "makers": [
+    [
+     "Cit Co., Ltd",
+     "690081646"
+    ]
+   ],
+   "products": [
+    {
+     "name": "DPC PINK AURA CUSHION NO.21",
+     "ndc": "71673-0007",
+     "category": "OTC monograph not final",
+     "start": "20170701",
+     "end": null,
+     "actives": [
+      [
+       "OCTINOXATE",
+       "4Y5P7MUD51",
+       [
+        "7",
+        "g",
+        "100",
+        "g",
+        7.0
+       ]
+      ],
+      [
+       "AMILOXATE",
+       "376KTP06K8",
+       [
+        "3",
+        "g",
+        "100",
+        "g",
+        3.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "3",
+        "g",
+        "100",
+        "g",
+        3.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "1.5",
+        "g",
+        "100",
+        "g",
+        1.5
+       ]
+      ],
+      [
+       "TITANIUM DIOXIDE",
+       "15FIX9V2JP",
+       [
+        "13.3",
+        "g",
+        "100",
+        "g",
+        13.3
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "577aea49-6092-3ede-e053-2991aa0a0283",
+   "date": "20170824",
+   "version": "1",
+   "labeler": "MSCO",
+   "makers": [
+    [
+     "Cit Co., Ltd",
+     "690081646"
+    ]
+   ],
+   "products": [
+    {
+     "name": "DPC PINK AURA CUSHION NO.23",
+     "ndc": "71673-0008",
+     "category": "OTC monograph not final",
+     "start": "20170701",
+     "end": null,
+     "actives": [
+      [
+       "OCTINOXATE",
+       "4Y5P7MUD51",
+       [
+        "7",
+        "g",
+        "100",
+        "g",
+        7.0
+       ]
+      ],
+      [
+       "AMILOXATE",
+       "376KTP06K8",
+       [
+        "3",
+        "g",
+        "100",
+        "g",
+        3.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "3",
+        "g",
+        "100",
+        "g",
+        3.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "1.5",
+        "g",
+        "100",
+        "g",
+        1.5
+       ]
+      ],
+      [
+       "TITANIUM DIOXIDE",
+       "15FIX9V2JP",
+       [
+        "12.7",
+        "g",
+        "100",
+        "g",
+        12.7
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "ff3ef5f7-4846-48c6-aebc-26723f7f2320",
+   "date": "20120607",
+   "version": "1",
+   "labeler": "SPAI-SONS PHARMACEUTICAL INTERNATIONAL COSMETICS",
+   "makers": [
+    [
+     "SPAI-SONS PHARMACEUTICAL INTERNATIONAL COSMETICS",
+     "880172184"
+    ]
+   ],
+   "products": [
+    {
+     "name": "SPA SKILHA",
+     "ndc": "66854-025",
+     "category": "OTC monograph final",
+     "start": "20120630",
+     "end": null,
+     "actives": [
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "1.5",
+        "g",
+        "100",
+        "g",
+        1.5
+       ]
+      ],
+      [
+       "OCTINOXATE",
+       "4Y5P7MUD51",
+       [
+        "7.5",
+        "g",
+        "100",
+        "g",
+        7.5
+       ]
+      ],
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "4",
+        "g",
+        "100",
+        "g",
+        4.0
+       ]
+      ],
+      [
+       "TITANIUM DIOXIDE",
+       "15FIX9V2JP",
+       [
+        "2.0",
+        "g",
+        "100",
+        "g",
+        2.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "5625e12e-3e3b-4268-a21a-c2800753f7e8",
+   "date": "20111201",
+   "version": "1",
+   "labeler": "WIZCOZ CORPORATION LTD",
+   "makers": [
+    [
+     "WIZCOZ CORPORATION LTD",
+     "690397273"
+    ]
+   ],
+   "products": [
+    {
+     "name": "Homme Aqua Sun Block SPF50 Plus PA 2Plus",
+     "ndc": "49715-013",
+     "category": "OTC monograph final",
+     "start": "20111201",
+     "end": null,
+     "actives": [
+      [
+       "OCTINOXATE",
+       "4Y5P7MUD51",
+       [
+        "3.26",
+        "g",
+        "43.5",
+        "g",
+        7.494
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "2.175",
+        "g",
+        "43.5",
+        "g",
+        5.0
+       ]
+      ],
+      [
+       "ENSULIZOLE",
+       "9YQ9DI1W42",
+       [
+        "1.74",
+        "g",
+        "43.5",
+        "g",
+        4.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "1.305",
+        "g",
+        "43.5",
+        "g",
+        3.0
+       ]
+      ],
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "1.305",
+        "g",
+        "43.5",
+        "g",
+        3.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "e6937dda-afe6-4f65-83e8-1a5a6ba15390",
+   "date": "20110928",
+   "version": "2",
+   "labeler": "LG Household and Healthcare, Inc.",
+   "makers": [
+    [
+     "LG Household and Healthcare, Inc.",
+     "688276187"
+    ]
+   ],
+   "products": [
+    {
+     "name": "SOORYEHAN HYO FERMENTED SUN BLOCK",
+     "ndc": "53208-549",
+     "category": "OTC monograph not final",
+     "start": "20110927",
+     "end": null,
+     "actives": [
+      [
+       "OCTINOXATE",
+       "4Y5P7MUD51",
+       [
+        "7",
+        "mL",
+        "100",
+        "mL",
+        7.0
+       ]
+      ],
+      [
+       "TITANIUM DIOXIDE",
+       "15FIX9V2JP",
+       [
+        "2.52",
+        "mL",
+        "100",
+        "mL",
+        2.52
+       ]
+      ],
+      [
+       "AMILOXATE",
+       "376KTP06K8",
+       [
+        "1.6",
+        "mL",
+        "100",
+        "mL",
+        1.6
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "1",
+        "mL",
+        "100",
+        "mL",
+        1.0
+       ]
+      ],
+      [
+       "DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE",
+       "ANQ870JD20",
+       [
+        "1",
+        "mL",
+        "100",
+        "mL",
+        1.0
+       ]
+      ],
+      [
+       "ENSULIZOLE",
+       "9YQ9DI1W42",
+       [
+        "3.9",
+        "mL",
+        "100",
+        "mL",
+        3.9
+       ]
+      ],
+      [
+       "TROMETHAMINE",
+       "023C2WHX2V",
+       [
+        "2.63",
+        "mL",
+        "100",
+        "mL",
+        2.63
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "a7da1a3d-4800-4671-956d-b6477b2c809c",
+   "date": "20110803",
+   "version": "1",
+   "labeler": "LG Household and Healthcare, Inc.",
+   "makers": [
+    [
+     "LG Household and Healthcare, Inc.",
+     "688276187"
+    ]
+   ],
+   "products": [
+    {
+     "name": "OHUI SUN SCIENCE Perfect Sunblock Blue EX plus",
+     "ndc": "53208-539",
+     "category": "OTC monograph not final",
+     "start": "20110803",
+     "end": null,
+     "actives": [
+      [
+       "TITANIUM DIOXIDE",
+       "15FIX9V2JP",
+       [
+        "9",
+        "mL",
+        "100",
+        "mL",
+        9.0
+       ]
+      ],
+      [
+       "POLYSILICONE-15",
+       "F8DRP5BB29",
+       [
+        "5",
+        "mL",
+        "100",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "4.8",
+        "mL",
+        "100",
+        "mL",
+        4.8
+       ]
+      ],
+      [
+       "ENSULIZOLE",
+       "9YQ9DI1W42",
+       [
+        "3.9",
+        "mL",
+        "100",
+        "mL",
+        3.9
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "2",
+        "mL",
+        "100",
+        "mL",
+        2.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "f64f75d4-1a02-4463-bcc0-a923dadd1b19",
+   "date": "20110407",
+   "version": "1",
+   "labeler": "LG Household and Healthcare, Inc.",
+   "makers": [
+    [
+     "LG Household and Healthcare, Inc.",
+     "688276187"
+    ]
+   ],
+   "products": [
+    {
+     "name": "OHUI SUNSCIENCE LUMINOUS WHITENING SUNBLOCK",
+     "ndc": "53208-518",
+     "category": "OTC monograph not final",
+     "start": "20110406",
+     "end": null,
+     "actives": [
+      [
+       "ENSULIZOLE",
+       "9YQ9DI1W42",
+       [
+        "3.9",
+        "mL",
+        "100",
+        "mL",
+        3.9
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "4.7",
+        "mL",
+        "100",
+        "mL",
+        4.7
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "1.5",
+        "mL",
+        "100",
+        "mL",
+        1.5
+       ]
+      ],
+      [
+       "OCTOCRYLENE",
+       "5A68WGF6WM",
+       [
+        "5",
+        "mL",
+        "100",
+        "mL",
+        5.0
+       ]
+      ],
+      [
+       "DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE",
+       "ANQ870JD20",
+       [
+        "1",
+        "mL",
+        "100",
+        "mL",
+        1.0
+       ]
+      ],
+      [
+       "ZINC OXIDE",
+       "SOI2LOH54Z",
+       [
+        "12.3",
+        "mL",
+        "100",
+        "mL",
+        12.3
+       ]
+      ],
+      [
+       "TITANIUM DIOXIDE",
+       "15FIX9V2JP",
+       [
+        "3.67",
+        "mL",
+        "100",
+        "mL",
+        3.67
+       ]
+      ],
+      [
+       "ATRACTYLODES JAPONICA ROOT OIL",
+       "EC228KGY00",
+       [
+        "0.525",
+        "mL",
+        "100",
+        "mL",
+        0.525
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "fbd37cc7-374d-4946-9872-fca701b36ec2",
+   "date": "20110316",
+   "version": "1",
+   "labeler": "LG Household and Healthcare, Inc.",
+   "makers": [
+    [
+     "LG Household and Healthcare, Inc.",
+     "688276187"
+    ]
+   ],
+   "products": [
+    {
+     "name": "The History of Whoo Jin Hae Yoon Sun",
+     "ndc": "53208-503",
+     "category": "OTC monograph not final",
+     "start": "20110316",
+     "end": null,
+     "actives": [
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "1",
+        "mL",
+        "100",
+        "mL",
+        1.0
+       ]
+      ],
+      [
+       "OCTINOXATE",
+       "4Y5P7MUD51",
+       [
+        "7",
+        "mL",
+        "100",
+        "mL",
+        7.0
+       ]
+      ],
+      [
+       "TITANIUM DIOXIDE",
+       "15FIX9V2JP",
+       [
+        "2.58",
+        "mL",
+        "100",
+        "mL",
+        2.58
+       ]
+      ],
+      [
+       "AMILOXATE",
+       "376KTP06K8",
+       [
+        "1.6",
+        "mL",
+        "100",
+        "mL",
+        1.6
+       ]
+      ],
+      [
+       "DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE",
+       "ANQ870JD20",
+       [
+        "1",
+        "mL",
+        "100",
+        "mL",
+        1.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "e28a7021-dc18-4c88-bbd9-50ec05d27004",
+   "date": "20100716",
+   "version": "1",
+   "labeler": "LG Household and Healthcare, Inc.",
+   "makers": [
+    [
+     "LG Household and Healthcare, Inc.",
+     "688276187"
+    ]
+   ],
+   "products": [
+    {
+     "name": "OHUI Sun Science intensive sunblock cake EX",
+     "ndc": "53208-473",
+     "category": "OTC monograph not final",
+     "start": "20100716",
+     "end": null,
+     "actives": [
+      [
+       "ZINC OXIDE",
+       "SOI2LOH54Z",
+       [
+        "10.528",
+        "g",
+        "100",
+        "g",
+        10.528
+       ]
+      ],
+      [
+       "OCTINOXATE",
+       "4Y5P7MUD51",
+       [
+        "7",
+        "g",
+        "100",
+        "g",
+        7.0
+       ]
+      ],
+      [
+       "TITANIUM DIOXIDE",
+       "15FIX9V2JP",
+       [
+        "4",
+        "g",
+        "100",
+        "g",
+        4.0
+       ]
+      ],
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "1.5",
+        "g",
+        "100",
+        "g",
+        1.5
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "7df988b1-8a39-4432-a4a4-a729f021afd7",
+   "date": "20100430",
+   "version": "2",
+   "labeler": "LG Household and Healthcare, Inc.",
+   "makers": [
+    [
+     "LG Household and Healthcare, Inc.",
+     "688276187"
+    ]
+   ],
+   "products": [
+    {
+     "name": "THE HISTORY OF WHOO GONG JIN HYANG HAE YOON SUN",
+     "ndc": "53208-452",
+     "category": "OTC monograph not final",
+     "start": "20100430",
+     "end": null,
+     "actives": [
+      [
+       "BEMOTRIZINOL",
+       "PWZ1720CBH",
+       [
+        "0.8",
+        "mL",
+        "100",
+        "mL",
+        0.8
+       ]
+      ],
+      [
+       "OCTINOXATE",
+       "4Y5P7MUD51",
+       [
+        "7",
+        "mL",
+        "100",
+        "mL",
+        7.0
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "compare": [
+  {
+   "setid": "228dcd68-aaba-0451-e063-6394a90a8ad0",
+   "date": "20260420",
+   "version": "5",
+   "labeler": "SEORIN COMPANY Co., Ltd.",
+   "makers": [
+    [
+     "Kolmar Korea Co., Ltd\t",
+     "963271745"
+    ]
+   ],
+   "products": [
+    {
+     "name": "ROUND LAB BIRCH JUICE MOISTURIZING UVLOCK SUNSCREEN SPF50 BROAD SPECTRUM",
+     "ndc": "84616-007",
+     "category": "OTC Monograph Drug",
+     "start": "20240918",
+     "end": null,
+     "actives": [
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "13.5",
+        "g",
+        "100",
+        "mL",
+        13.5
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "4.5",
+        "g",
+        "100",
+        "mL",
+        4.5
+       ]
+      ],
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "2.7",
+        "g",
+        "100",
+        "mL",
+        2.7
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "setid": "4260e410-d2d5-71b4-e063-6294a90a05b8",
+   "date": "20261208",
+   "version": "2",
+   "labeler": "SEORIN COMPANY Co., Ltd.",
+   "makers": [
+    [
+     "Kolmar Korea Co., Ltd\t",
+     "963271745"
+    ]
+   ],
+   "products": [
+    {
+     "name": "ROUND LAB BIRCH JUICE MOISTURIZING UVLOCK SUNSCREEN SPF45 BROAD SPECTRUM",
+     "ndc": "84616-005",
+     "category": "OTC Monograph Drug",
+     "start": "20240918",
+     "end": null,
+     "actives": [
+      [
+       "HOMOSALATE",
+       "V06SV4M95S",
+       [
+        "13.5",
+        "g",
+        "100",
+        "mL",
+        13.5
+       ]
+      ],
+      [
+       "OCTISALATE",
+       "4X49Y0596W",
+       [
+        "4.5",
+        "g",
+        "100",
+        "mL",
+        4.5
+       ]
+      ],
+      [
+       "AVOBENZONE",
+       "G63QQF2NOX",
+       [
+        "2.7",
+        "g",
+        "100",
+        "mL",
+        2.7
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

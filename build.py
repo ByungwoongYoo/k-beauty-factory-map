@@ -274,6 +274,11 @@ def home():
 <button class="more" id="more" type="button" hidden>Show all {len(BRANDS)} brands</button>
 </section>
 
+<section class="wrap block" id="bemotrizinol">
+<h2>New in the US: bemotrizinol</h2>
+<p>The FDA added this filter in June 2026. We’ve found one Korean sunscreen label that lists it since then, for a new Round Lab UVLOCK cream. <a class="go" href="{BEMT_PAGE}">See the label</a>.</p>
+</section>
+
 <section class="wrap block split" id="map">
 <div><h2>Where they are</h2><p>Each dot is a town. The bigger the dot, the more brands its factories make. Addresses come from the FDA's own register of drug factories, checked on {human(REG['checked'])}.</p><p><a class="go" href="factories/">See all {n_k} companies and addresses</a></p></div>
 {outline_map()}
@@ -398,6 +403,8 @@ def brand_page(b):
     un = DATA["unnamed"].get(b)
     if un:
         note += f"<p class='after'>{plural(un, 'other current US label')} from {e(b)} {'does' if un == 1 else 'do'}n't name a manufacturer.</p>"
+    if b == "Round Lab":
+        note += f'<p class="after">One of the UVLOCK creams lists bemotrizinol, the filter the FDA added in 2026. <a href="../{BEMT_PAGE}">See which one</a>.</p>'
     body = f"""
 <section class="hero small"><div class="wrap"><div class="ask"><h1>Who makes {nb(b)} sunscreen?</h1><p>{e(lead)}</p></div></div></section>
 <section class="wrap block"><h2>{'Factories' if len(cs) > 1 else 'Factory'}</h2><ol class="companies">{parts}</ol></section>
@@ -462,6 +469,83 @@ def find_page():
     page("find-a-factory.html", "Find a sunscreen manufacturer in Korea for your brand", "Tell us what you want to make. We ask Korean sunscreen factories about minimum order, price and timing, and reply to you in English.", body)
 
 
+BEMT_PAGE = "bemotrizinol-korean-sunscreens.html"
+
+
+def bemt_page():
+    """Which US labels list bemotrizinol, the filter the FDA added in June 2026."""
+    d = json.loads((ROOT / "data/bemotrizinol.json").read_text())
+    names = json.loads((ROOT / "data/bemotrizinol_names.json").read_text())
+    unknown = [l["setid"] for l in d["labels"] if l["setid"] not in names]
+    if unknown:
+        raise SystemExit(f"Add these labels to data/bemotrizinol_names.json first: {unknown}")
+    pct = lambda x: f"{x:g}%"
+    share = lambda l: pct(next(a[2][4] for a in l["products"][0]["actives"] if a[1] == d["unii"]))
+    makers = {"689135085": "STC Nara", "557795360": "Eyesome", "688276187": "LG Household &amp; Health Care"}
+    maker = lambda l: factory_link(SITES[l["makers"][0][1]]["company"]) if l["makers"][0][1] in SITES else makers[l["makers"][0][1]]
+
+    def group(k):
+        out = collections.OrderedDict()
+        for l in d["labels"]:
+            if names[l["setid"]][0] == k:
+                out.setdefault(tuple(names[l["setid"]][1:]), []).append(l)
+        return out
+    (hit,), = group("korea-new").values()
+    old, others = group("korea-old"), group("other-new")
+    start = hit["products"][0]["start"]
+    link = lambda ls: f'<a href="{label_url(ls[0]["setid"])}">{human(ls[0]["date"])}</a>'
+
+    def mix(l):
+        acts = sorted(l["products"][0]["actives"], key=lambda a: (a[1] != d["unii"], a[0]))
+        t = [f'<span class="nb">{e(a[0].lower())} {pct(a[2][4])}</span>' for a in acts]
+        if acts[0][1] == d["unii"]:
+            t[0] = f"<strong>{t[0]}</strong>"
+        t[0] = re.sub(r'(<span class="nb">)(\w)', lambda m: m[1] + m[2].upper(), t[0], count=1)
+        return ", ".join(t)
+    spf = lambda l: re.search(r"SPF\s?(\d+)", l["products"][0]["name"], re.I)[1]
+    versions = "".join(
+        f'<tr><th scope="row">SPF {spf(l)}{" with bemotrizinol" if l is hit else ""}</th><td data-h="Active"><span>{mix(l)}</span></td>'
+        f'<td data-h="Factory">{maker(l)}</td><td data-h="Label">{link([l])}</td></tr>' for l in [hit] + d["compare"])
+    old_rows = "".join(
+        f'<tr><th scope="row">{brand_link(b)}</th><td data-h="Product">{e(n)}</td><td data-h="Bemotrizinol">{share(ls[0])}</td><td data-h="Factory">{maker(ls[0])}</td><td data-h="Label">{link(ls)}</td></tr>'
+        for (b, n), ls in old.items())
+    other_rows = "".join(
+        f'<tr><th scope="row">{nb(b)}</th><td data-h="Product">{e(n)}</td><td data-h="Bemotrizinol">{share(ls[0])}</td><td data-h="Label">{link(ls)}</td></tr>'
+        for (b, n), ls in others.items())
+    left = sum(v[0] == "other-old" for v in names.values() if isinstance(v, list))
+    body = f"""
+<section class="hero small"><div class="wrap"><div class="ask"><h1>Which Korean sunscreens have bemotrizinol in the US?</h1>
+<p>One so far, going by the labels. A new Birch Juice UVLOCK cream from {brand_link('Round Lab')} lists {share(hit)} bemotrizinol and names Cosmax as the factory. We haven’t confirmed that any store sells it yet.</p></div></div></section>
+
+<section class="wrap block"><h2>Round Lab has three UVLOCK creams on file</h2>
+<p>The names are almost the same, so read the Drug Facts panel on the box. If bemotrizinol isn’t among the active ingredients, it’s one of the other two. On {human(d["read"])}, <a href="https://roundlab.com/products/birch-moisturizing-uv-sunscreen">Round Lab’s US store</a> listed avobenzone, homosalate and octisalate for its SPF 50 cream.</p>
+<table class="list"><thead><tr><th scope="col">Version</th><th scope="col">Active ingredients</th><th scope="col">Factory on the label</th><th scope="col">Official label</th></tr></thead><tbody>{versions}</tbody></table>
+<p class="after">The label with bemotrizinol gives {human(start)} as the date its marketing starts.</p></section>
+
+<section class="wrap block"><h2>Older labels from Korea that list it</h2>
+<p>K-beauty used this filter long before the US allowed it. These labels were filed before June\u00a02026, some of them more than ten years ago. A label can stay on file after a product is gone, so don’t read this as a shopping list.</p>
+<table class="list"><thead><tr><th scope="col">Brand</th><th scope="col">Product</th><th scope="col">Bemotrizinol</th><th scope="col">Factory on the label</th><th scope="col">Official label</th></tr></thead><tbody>{old_rows}</tbody></table></section>
+
+<section class="wrap block"><h2>What changed in 2026</h2>
+<dl class="rows">
+<div><dt>What the FDA did</dt><dd>It added bemotrizinol to the sunscreen ingredients it allows, at up to 6%. The <a href="https://www.accessdata.fda.gov/drugsatfda_docs/omuf/Order/OTC000039_Final_Administrative_Order.pdf">order</a> came out in June and took effect on {human("20260809")}.</dd></div>
+<div><dt>Other names for it</dt><dd>BEMT, Tinosorb S and Parsol Shield. Several of the Korean labels above write it out as <span class="nb">bis-ethylhexyloxyphenol</span> methoxyphenyl triazine.</dd></div>
+<div><dt>The version sold in Korea</dt><dd>It can be a different formula under the same name. Check the ingredient list on the pack you’re buying.</dd></div>
+<div><dt>What a label doesn’t prove</dt><dd>A filed label isn’t FDA approval, and it doesn’t show that the product is in stores.</dd></div>
+</dl></section>
+
+<section class="wrap block"><h2>Other brands with it on a US label</h2>
+<p>We found {len(others)} more products with labels from August 2026 or later. Neutrogena and Aveeno use 6%, the most the FDA allows.</p>
+<table class="list"><thead><tr><th scope="col">Brand</th><th scope="col">Product</th><th scope="col">Bemotrizinol</th><th scope="col">Official label</th></tr></thead><tbody>{other_rows}</tbody></table></section>
+{ask("", "Making a bemotrizinol sunscreen in Korea?")}
+
+<section class="wrap block"><h2>How we looked</h2>
+<p>On {human(d["read"])} we searched DailyMed by the code the FDA gives this ingredient, which finds it under any name. That returned {len(d["labels"])} labels. {left} aren’t shown: they were filed before June\u00a02026, and they’re either from other countries or from a company we couldn’t place. You can see <a href="{REPO}/blob/main/data/bemotrizinol.json">all {len(d["labels"])} on GitHub</a>.</p></section>
+"""
+    page(BEMT_PAGE, "Korean sunscreens with bemotrizinol in the US: what the labels show",
+         f"A Round Lab Birch Juice UVLOCK cream is the first Korean sunscreen we found with {share(hit)} bemotrizinol on a US label since the FDA added the filter. How to tell it from the older versions.", body)
+
+
 def csv():
     q = lambda s: '"' + str(s).replace('"', '""') + '"'
     lines = ["brand,product,type,us_filters,spf,factory,plant_registered_name,town,country,label_filed_by,label_date,label_url"]
@@ -487,8 +571,9 @@ def main():
         brand_page(b)
     check_page()
     find_page()
+    bemt_page()
     csv()
-    urls = [""] + ["factories/"] + [f"factories/{c}.html" for c in F_PAGES] + [f"brands/{slug(b)}.html" for b in B_PAGES] + ["check-a-label.html", "find-a-factory.html"]
+    urls = [""] + ["factories/"] + [f"factories/{c}.html" for c in F_PAGES] + [f"brands/{slug(b)}.html" for b in B_PAGES] + ["check-a-label.html", "find-a-factory.html", BEMT_PAGE]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(
         f"<url><loc>{BASE}/{u}</loc><lastmod>{META['read']}</lastmod></url>" for u in urls) + "</urlset>\n", encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
