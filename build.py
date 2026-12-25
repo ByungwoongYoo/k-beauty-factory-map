@@ -5,6 +5,7 @@ import collections, datetime, html, json, math, pathlib, re, shutil
 ROOT = pathlib.Path(__file__).resolve().parent
 OUT = ROOT / "docs"
 GSC_FILE = "google3022b68cdad9128c.html"
+FORM = "https://docs.google.com/forms/d/e/1FAIpQLSfUyXYRmevss0ueIvum-C89_7ILdpngIl90TN7ZtGY676cp5Q/viewform"
 BASE = "https://byungwoongyoo.github.io/k-beauty-factory-map"
 REPO = "https://github.com/ByungwoongYoo/k-beauty-factory-map"
 SITE = "K-Beauty Factory Map"
@@ -137,11 +138,11 @@ def page(path, title, desc, body, up="", ld=None, extra=""):
 </head>
 <body>
 <div class="crimp"><div class="wrap"><span>Labels read {human(META['read'])}</span></div></div>
-<header class="top"><div class="wrap"><a class="mark" href="{up or './'}">{SITE}</a><nav aria-label="Main"><a href="{up or './'}#brands">Brands</a><a href="{up}factories/"{here('factories/')}>Factories</a><a href="{up}check-a-label.html"{here('check')}>Check a label yourself</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="mark" href="{up or './'}">{SITE}</a><nav aria-label="Main"><a href="{up or './'}#brands">Brands</a><a href="{up}factories/"{here('factories/')}>Factories</a><a href="{up}check-a-label.html"{here('check')}>Check a label yourself</a><a href="{up}find-a-factory.html"{here('find')}>Find a factory</a></nav></div></header>
 <main>
 {body}
 </main>
-<footer><div class="wrap"><p>Built from public US government records: <a href="https://open.fda.gov/data/ndc/">FDA drug listings</a>, <a href="https://dailymed.nlm.nih.gov/">DailyMed labels</a> and the <a href="{REG['source']}">FDA establishment register</a>. This site isn't connected to the FDA, or to any brand or factory named here. A listing isn't FDA approval.</p><p>Something wrong or out of date? <a href="{REPO}/issues">Tell us on GitHub</a>.</p></div></footer>
+<footer><div class="wrap"><p>Built from public US government records: <a href="https://open.fda.gov/data/ndc/">FDA drug listings</a>, <a href="https://dailymed.nlm.nih.gov/">DailyMed labels</a> and the <a href="{REG['source']}">FDA establishment register</a>. This site isn't connected to the FDA, or to any brand or factory named here. A listing isn't FDA approval.</p><p>Something wrong or out of date? <a class="nb" href="{REPO}/issues">Tell us on GitHub</a>.</p></div></footer>
 {extra}
 </body>
 </html>
@@ -155,6 +156,11 @@ def page(path, title, desc, body, up="", ld=None, extra=""):
 
 
 # ---------------------------------------------------------------- pieces
+def ask(up="", text="Want one of these factories for your own product?"):
+    return (f'<section class="wrap block"><div class="ask-us"><div><h2>{text}</h2><p>Tell us what you want to make. We ask Korean factories in Korean and write back to you in English.</p></div>'
+            f'<a class="button" href="{up}find-a-factory.html">Find a factory</a></div></section>')
+
+
 def outline_map(up="", only=None, w=600):
     """South Korea's mainland outline with one dot per town, sized by how many brands its factories make."""
     polys = json.loads((ROOT / "data/korea_outline.json").read_text())
@@ -278,6 +284,7 @@ def home():
 <p class="sub">Number of brands per type. Useful if you're looking for a manufacturer with a stick, cushion or mist already on US labels.</p>
 {matrix}
 </section>
+{ask()}
 
 <section class="wrap block" id="abroad">
 <h2>Korean brand, North American factory</h2>
@@ -323,6 +330,7 @@ def factories_index():
 <section class="hero small"><div class="wrap"><div class="ask"><h1>Korean factories behind US sunscreens</h1>
 <p>{len(KOREAN)} companies in Korea are named as the manufacturer on current US sunscreen labels. Addresses are from the FDA's register of drug factories, checked on {human(REG['checked'])}.</p></div></div></section>
 <section class="wrap block"><ol class="companies">{items}</ol></section>
+{ask("../")}
 <section class="wrap block split"><div><h2>On the map</h2><p>Dots mark the town, not the exact building. A bigger dot means more brands.</p></div>{outline_map()}</section>
 """
     page("factories/index.html", f"Korean sunscreen manufacturers: {len(KOREAN)} factories named on US labels",
@@ -355,6 +363,7 @@ def factory_page(c):
 <section class="wrap block"><h2>{'Plants' if len(used) > 1 else 'Plant'}</h2>
 <table class="list"><thead><tr><th scope="col">Registered name</th><th scope="col">Address</th><th scope="col">Brands</th><th scope="col">Registered until</th></tr></thead><tbody>{sites}</tbody></table></section>
 <section class="wrap block"><h2>Products</h2>{product_table(ps, '../', 'brand')}</section>
+{ask("../", "Making your own sunscreen in Korea?")}
 <section class="wrap block"><p>Only products with US sunscreen filters appear in these records. {e(co['name'])} may make many other cosmetics that don't. <a href="../factories/">See the other factories</a>.</p></section>
 """
     page(f"factories/{c}.html", f"{co['name']}: {plural(len(bs), 'sunscreen brand')} it makes, from US labels",
@@ -421,6 +430,38 @@ def check_page():
     page("check-a-label.html", "How to find out which factory made a sunscreen", "Four steps to find the manufacturer on any US sunscreen label, using DailyMed and the FDA register.", body)
 
 
+def find_page():
+    n = len(KOREAN)
+    body = f"""
+<section class="hero small"><div class="wrap"><div class="ask"><h1>Find a factory in Korea for your sunscreen</h1>
+<p>Tell us what you want to make. We ask Korean factories in Korean, then write back to you in English.</p>
+<p><a class="button" href="{FORM}">Tell us about your product</a></p>
+<p class="small-print"><span class="nb">Seven questions on a Google form.</span> <span class="nb">No account needed.</span></p></div></div></section>
+<section class="wrap block"><h2>What you get back</h2>
+<dl class="rows">
+<div><dt>Up to three factories</dt><dd>We start from the {n} companies on this site and look further if none of them fits.</dd></div>
+<div><dt>Their answers in English</dt><dd>Smallest order they accept, price, and how long it takes. If a factory doesn’t reply, we tell you that too.</dd></div>
+<div><dt>Where each one stands with the FDA</dt><dd>Address, how long its registration runs, and which US sunscreen labels already name it.</dd></div>
+</dl></section>
+<section class="wrap block"><h2>What happens after you send it</h2>
+<ol class="steps">
+<li><h3>We reply by email within five working days</h3><p>We say whether we can help and ask about anything that’s missing.</p></li>
+<li><h3>You decide</h3><p>We agree on the work and any cost by email before we contact a factory for you.</p></li>
+<li><h3>We ask the factories</h3><p>You get their answers in one English document, with a contact address for each factory that replied.</p></li>
+</ol></section>
+<section class="wrap block limits"><h2>Cost and limits</h2>
+<dl>
+<div><dt>Asking is free</dt><dd>Nothing is charged through the form. We plan to charge $149 for each search later, and we’ll always tell you the price first.</dd></div>
+<div><dt>We work by email</dt><dd>No phone or video calls, so you get everything in writing.</dd></div>
+<div><dt>Who we are</dt><dd>A small independent project in Seoul. We’re not a factory, and no factory pays us to be listed or recommended.</dd></div>
+<div><dt>What we can’t promise</dt><dd>A factory may turn down your order. We don’t test formulas, arrange shipping or give legal advice on selling sunscreen in your country.</dd></div>
+<div><dt>Your details</dt><dd>Google Forms stores your answers for us. We use them only to reply to you, and we don’t give your name or email to a factory unless you agree. Reply to our email if you want them deleted.</dd></div>
+</dl></section>
+<section class="wrap block"><p><a class="button" href="{FORM}">Tell us about your product</a></p></section>
+"""
+    page("find-a-factory.html", "Find a sunscreen manufacturer in Korea for your brand", "Tell us what you want to make. We ask Korean sunscreen factories about minimum order, price and timing, and reply to you in English.", body)
+
+
 def csv():
     q = lambda s: '"' + str(s).replace('"', '""') + '"'
     lines = ["brand,product,type,us_filters,spf,factory,plant_registered_name,town,country,label_filed_by,label_date,label_url"]
@@ -445,8 +486,9 @@ def main():
     for b in B_PAGES:
         brand_page(b)
     check_page()
+    find_page()
     csv()
-    urls = [""] + ["factories/"] + [f"factories/{c}.html" for c in F_PAGES] + [f"brands/{slug(b)}.html" for b in B_PAGES] + ["check-a-label.html"]
+    urls = [""] + ["factories/"] + [f"factories/{c}.html" for c in F_PAGES] + [f"brands/{slug(b)}.html" for b in B_PAGES] + ["check-a-label.html", "find-a-factory.html"]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(
         f"<url><loc>{BASE}/{u}</loc><lastmod>{META['read']}</lastmod></url>" for u in urls) + "</urlset>\n", encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
