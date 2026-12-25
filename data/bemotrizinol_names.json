@@ -1,5 +1,9 @@
 {
- "_note": "Matched by hand. korea-old = filed before June 2026 by a Korean brand or naming a Korean factory. other-old labels are counted but not listed. Homme Aqua (Wizcoz) stays in other-old because we could not confirm where the company is.",
+ "_note": "Matched by hand. korea-old = filed before June 2026 by a Korean brand or naming a Korean factory. other-old labels are counted but not listed. Homme Aqua (Wizcoz) stays in other-old because we could not confirm where the company is. korea-new and other-new = label dated June 2026 or later.",
+ "_round_lab_store": {
+  "checked": "2026-12-25",
+  "lists_bemotrizinol": false
+ },
  "611c9682-d3ef-67e2-e063-6394a90a5056": [
   "korea-new",
   "Round Lab",

@@ -113,7 +113,7 @@ def some(xs, keep):
 
 
 # ---------------------------------------------------------------- page shell
-def page(path, title, desc, body, up="", ld=None, extra=""):
+def page(path, title, desc, body, up="", ld=None, extra="", read=None):
     url = f"{BASE}/{path}".replace("/index.html", "/")
     crumbs = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ""
     here = lambda k: ' aria-current="page"' if path.startswith(k) and k else ""
@@ -137,7 +137,7 @@ def page(path, title, desc, body, up="", ld=None, extra=""):
 {crumbs}
 </head>
 <body>
-<div class="crimp"><div class="wrap"><span>Labels read {human(META['read'])}</span></div></div>
+<div class="crimp"><div class="wrap"><span>Labels read {human(read or META['read'])}</span></div></div>
 <header class="top"><div class="wrap"><a class="mark" href="{up or './'}">{SITE}</a><nav aria-label="Main"><a href="{up or './'}#brands">Brands</a><a href="{up}factories/"{here('factories/')}>Factories</a><a href="{up}check-a-label.html"{here('check')}>Check a label yourself</a><a href="{up}find-a-factory.html"{here('find')}>Find a factory</a></nav></div></header>
 <main>
 {body}
@@ -276,7 +276,7 @@ def home():
 
 <section class="wrap block" id="bemotrizinol">
 <h2>New in the US: bemotrizinol</h2>
-<p>The FDA added this filter in June 2026. We’ve found one Korean sunscreen label that lists it since then, for a new Round Lab UVLOCK cream. <a class="go" href="{BEMT_PAGE}">See the label</a>.</p>
+<p>The FDA added this filter in June 2026. {bemt_home()} <a class="go" href="{BEMT_PAGE}">See the label{'' if len(bemt_new()) == 1 else 's'}</a>.</p>
 </section>
 
 <section class="wrap block split" id="map">
@@ -472,17 +472,42 @@ def find_page():
 BEMT_PAGE = "bemotrizinol-korean-sunscreens.html"
 
 
-def bemt_page():
-    """Which US labels list bemotrizinol, the filter the FDA added in June 2026."""
-    d = json.loads((ROOT / "data/bemotrizinol.json").read_text())
-    names = json.loads((ROOT / "data/bemotrizinol_names.json").read_text())
-    unknown = [l["setid"] for l in d["labels"] if l["setid"] not in names]
+BEMT = json.loads((ROOT / "data/bemotrizinol.json").read_text())
+BEMT_NAMES = json.loads((ROOT / "data/bemotrizinol_names.json").read_text())
+ROUND_LAB_BEMT = "611c9682-d3ef-67e2-e063-6394a90a5056"
+WORDS = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"]
+
+
+def bemt_new():
+    """Korean products with a label since the FDA's change: {(brand, product): [labels, newest first]}"""
+    unknown = [l["setid"] for l in BEMT["labels"] if l["setid"] not in BEMT_NAMES]
     if unknown:
         raise SystemExit(f"Add these labels to data/bemotrizinol_names.json first: {unknown}")
+    stale = [l["setid"] for l in BEMT["labels"] if BEMT_NAMES[l["setid"]][0].endswith("-old") and l["date"] >= "20260601"]
+    if stale:
+        raise SystemExit(f"These labels are sorted as old but were updated since June 2026. Sort them again: {stale}")
+    out = collections.OrderedDict()
+    for l in BEMT["labels"]:
+        if BEMT_NAMES[l["setid"]][0] == "korea-new":
+            out.setdefault(tuple(BEMT_NAMES[l["setid"]][1:]), []).append(l)
+    return out
+
+
+def bemt_home():
+    new = bemt_new()
+    brands = list(dict.fromkeys(b for b, _ in new))
+    if len(new) == 1:
+        return "We’ve found one Korean sunscreen label that lists it since then, for a new Round Lab UVLOCK cream."
+    return f"We’ve found {WORDS[len(new)] if len(new) < 10 else len(new)} Korean sunscreens that list it on a US label since then, from {join(brand_link(b) for b in brands)}."
+
+
+def bemt_page():
+    """Which US labels list bemotrizinol, the filter the FDA added in June 2026."""
+    d, names, new = BEMT, BEMT_NAMES, bemt_new()
     pct = lambda x: f"{x:g}%"
     share = lambda l: pct(next(a[2][4] for a in l["products"][0]["actives"] if a[1] == d["unii"]))
     makers = {"689135085": "STC Nara", "557795360": "Eyesome", "688276187": "LG Household &amp; Health Care"}
-    maker = lambda l: factory_link(SITES[l["makers"][0][1]]["company"]) if l["makers"][0][1] in SITES else makers[l["makers"][0][1]]
+    maker = lambda l: factory_link(SITES[l["makers"][0][1]]["company"]) if l["makers"] and l["makers"][0][1] in SITES else makers.get(l["makers"][0][1], e(l["makers"][0][0])) if l["makers"] else "Not named"
 
     def group(k):
         out = collections.OrderedDict()
@@ -490,7 +515,7 @@ def bemt_page():
             if names[l["setid"]][0] == k:
                 out.setdefault(tuple(names[l["setid"]][1:]), []).append(l)
         return out
-    (hit,), = group("korea-new").values()
+    hit = next(l for l in d["labels"] if l["setid"] == ROUND_LAB_BEMT)
     old, others = group("korea-old"), group("other-new")
     start = hit["products"][0]["start"]
     link = lambda ls: f'<a href="{label_url(ls[0]["setid"])}">{human(ls[0]["date"])}</a>'
@@ -512,13 +537,35 @@ def bemt_page():
     other_rows = "".join(
         f'<tr><th scope="row">{nb(b)}</th><td data-h="Product">{e(n)}</td><td data-h="Bemotrizinol">{share(ls[0])}</td><td data-h="Label">{link(ls)}</td></tr>'
         for (b, n), ls in others.items())
-    left = sum(v[0] == "other-old" for v in names.values() if isinstance(v, list))
+    left = sum(names[l["setid"]][0] == "other-old" for l in d["labels"])
+    store = names["_round_lab_store"]
+    shop = '<a href="https://roundlab.com/products/birch-moisturizing-uv-sunscreen">Round Lab’s US store</a>'
+    shop = (f"On {human(store['checked'])}, {shop} listed bemotrizinol for its SPF 50 cream." if store["lists_bemotrizinol"]
+            else f"On {human(store['checked'])}, {shop} listed avobenzone, homosalate and octisalate for its SPF 50 cream.")
+    n = len(new)
+    if n == 1:
+        sold = "Round Lab’s US store sells it." if store["lists_bemotrizinol"] else "We haven’t confirmed that any store sells it yet."
+        lead = f"One so far, going by the labels. A new Birch Juice UVLOCK cream from {brand_link('Round Lab')} lists {share(hit)} bemotrizinol and names Cosmax as the factory. {sold}"
+        desc = f"A Round Lab Birch Juice UVLOCK cream is the first Korean sunscreen we found with {share(hit)} bemotrizinol on a US label since the FDA added the filter. How to tell it from the older versions."
+        found = ""
+    else:
+        count = (WORDS[n] if n < 10 else str(n))
+        who = list(dict.fromkeys(b for b, _ in new))
+        lead = f"{count.capitalize()} so far, going by the labels: {'from' if len(who) > 1 else 'all from'} {join(brand_link(b) for b in who)}. A label doesn’t show that a store sells the product yet."
+        desc = f"{count.capitalize()} Korean sunscreens list bemotrizinol on a US label since the FDA added the filter in June 2026: {join(who)}. Factory, share and official label for each."
+        rows = "".join(
+            f'<tr><th scope="row">{brand_link(b)}</th><td data-h="Product">{e(p)}</td><td data-h="Bemotrizinol">{share(ls[0])}</td><td data-h="Factory">{maker(ls[0])}</td><td data-h="Label">{link(ls)}</td></tr>'
+            for (b, p), ls in new.items())
+        found = f"""
+<section class="wrap block"><h2>Korean sunscreens that list it</h2>
+<table class="list"><thead><tr><th scope="col">Brand</th><th scope="col">Product</th><th scope="col">Bemotrizinol</th><th scope="col">Factory on the label</th><th scope="col">Official label</th></tr></thead><tbody>{rows}</tbody></table></section>
+"""
     body = f"""
 <section class="hero small"><div class="wrap"><div class="ask"><h1>Which Korean sunscreens have bemotrizinol in the US?</h1>
-<p>One so far, going by the labels. A new Birch Juice UVLOCK cream from {brand_link('Round Lab')} lists {share(hit)} bemotrizinol and names Cosmax as the factory. We haven’t confirmed that any store sells it yet.</p></div></div></section>
-
+<p>{lead}</p></div></div></section>
+{found}
 <section class="wrap block"><h2>Round Lab has three UVLOCK creams on file</h2>
-<p>The names are almost the same, so read the Drug Facts panel on the box. If bemotrizinol isn’t among the active ingredients, it’s one of the other two. On {human(d["read"])}, <a href="https://roundlab.com/products/birch-moisturizing-uv-sunscreen">Round Lab’s US store</a> listed avobenzone, homosalate and octisalate for its SPF 50 cream.</p>
+<p>The names are almost the same, so read the Drug Facts panel on the box. If bemotrizinol isn’t among the active ingredients, it’s one of the other two. {shop}</p>
 <table class="list"><thead><tr><th scope="col">Version</th><th scope="col">Active ingredients</th><th scope="col">Factory on the label</th><th scope="col">Official label</th></tr></thead><tbody>{versions}</tbody></table>
 <p class="after">The label with bemotrizinol gives {human(start)} as the date its marketing starts.</p></section>
 
@@ -543,7 +590,7 @@ def bemt_page():
 <p>On {human(d["read"])} we searched DailyMed by the code the FDA gives this ingredient, which finds it under any name. That returned {len(d["labels"])} labels. {left} aren’t shown: they were filed before June\u00a02026, and they’re either from other countries or from a company we couldn’t place. You can see <a href="{REPO}/blob/main/data/bemotrizinol.json">all {len(d["labels"])} on GitHub</a>.</p></section>
 """
     page(BEMT_PAGE, "Korean sunscreens with bemotrizinol in the US: what the labels show",
-         f"A Round Lab Birch Juice UVLOCK cream is the first Korean sunscreen we found with {share(hit)} bemotrizinol on a US label since the FDA added the filter. How to tell it from the older versions.", body)
+         desc, body, read=d["read"])
 
 
 def csv():
@@ -575,7 +622,7 @@ def main():
     csv()
     urls = [""] + ["factories/"] + [f"factories/{c}.html" for c in F_PAGES] + [f"brands/{slug(b)}.html" for b in B_PAGES] + ["check-a-label.html", "find-a-factory.html", BEMT_PAGE]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(
-        f"<url><loc>{BASE}/{u}</loc><lastmod>{META['read']}</lastmod></url>" for u in urls) + "</urlset>\n", encoding="utf-8")
+        f"<url><loc>{BASE}/{u}</loc><lastmod>{BEMT['read'] if u == BEMT_PAGE else META['read']}</lastmod></url>" for u in urls) + "</urlset>\n", encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
     (OUT / ".nojekyll").write_text("")
     # Google Search Console ownership file. Keep it: deleting it drops the verified status.

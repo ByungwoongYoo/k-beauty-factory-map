@@ -90,7 +90,7 @@ def main():
     labels = [read(i) for i in sorted(set(ids))]
     none = [l["setid"] for l in labels if not l["products"]]
     labels = sorted((l for l in labels if l["products"]), key=lambda l: l["date"], reverse=True)
-    (HERE / "bemotrizinol.json").write_text(json.dumps(dict(read=datetime.date.today().isoformat(), unii=UNII, labels=labels, compare=[read(i, None) for i in COMPARE]), ensure_ascii=False, indent=1) + "\n")
+    (HERE / "bemotrizinol.json").write_text(json.dumps(dict(read=(datetime.datetime.utcnow() + datetime.timedelta(hours=9)).date().isoformat(), unii=UNII, labels=labels, compare=[read(i, None) for i in COMPARE]), ensure_ascii=False, indent=1) + "\n")
     print(len(ids), "labels found,", len(labels), "with it as an active;", "no active match:", none)
 
 
